@@ -23,7 +23,21 @@ jobs:
       - name: Build static mirror (no AI, deterministic)
         run: |
           mkdir -p _site
-          python3 build_mirror.py _site
+          ok=0
+          for i in 1 2 3 4 5; do
+            python3 build_mirror.py _site || true
+            if python3 -c "import json,sys; d=json.load(open('_site/feed.json')); sys.exit(0 if d.get('posts') else 1)" 2>/dev/null; then
+              ok=1; break
+            fi
+            echo "build attempt $i produced no posts, retrying"
+            sleep 15
+          done
+          if [ "$ok" != "1" ]; then
+            echo "live feed unreachable - keeping last good snapshot"
+            for f in index.html feed.json feed.txt feed.md rss.xml llms.txt status.json; do
+              if [ -f "$f" ]; then cp "$f" "_site/$f"; fi
+            done
+          fi
           cp .nojekyll _site/.nojekyll
       - name: Merge update journal
         run: |
