@@ -1,1 +1,20 @@
-bmFtZTogSGVhcnRiZWF0Cm9uOgogIHNjaGVkdWxlOgogICAgLSBjcm9uOiAnKi81ICogKiAqIConCiAgd3b3JrbG93X2Rpc3BhdGNoOgogIHBlcm1pc3Npb25zOgogIGNvbnRlbnRzOiB3cml0ZQpqb2JzOgogIGJlYXQ6CiAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXQvdjQKICAgICAgICAtIG5hbWU6IFJlY29yZCBoZWFydGJlYXQKICAgICAgICBydW46IGVjaG8gImJlYXQgJCgoZGF0ZSAtdSArJUZUKSR6KSIgPj4gaGVhcnRiYXQubG9nCiAgICAgICAgd2l0aCBjb25maWcgdXNlci5uYW1lICJzaHVtMjQtbWlycm9yLWJvdCIKICAgICAgICAgd2l0aCB1c2VyLmVtYWlsICJib3RAdXNlcnMubm9yZXBseS5naXRodWIuY29tIgogICAgICAgICAgZ2l0IGFkZCBoZWFydGJlYXQubG9nCiAgICAgICAgZ2l0IGNvbW1pdCAtbSAiaGVhcnRiZWF0ICQoZGF0ZSAtdSArJUZUKSR6IiB8fCB0cnVlCiAgICAgICAgZ2l0IHB1c2ggfHwgdHJ1ZQ==
+name: Heartbeat
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  beat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record heartbeat
+        run: |
+          echo "beat $(date -u +%FT%TZ)" >> heartbeat.log
+          git config user.name "shum24-mirror-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add heartbeat.log
+          git commit -m "heartbeat $(date -u +%FT%TZ)" || true
+          git push || true
