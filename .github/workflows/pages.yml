@@ -50,6 +50,8 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      - name: Wait for artifact to be visible
+        run: sleep 20
       - name: Deploy to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@v4
