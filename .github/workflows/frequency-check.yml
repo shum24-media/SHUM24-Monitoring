@@ -1,0 +1,32 @@
+name: Update frequency check
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify snapshot freshness
+        run: |
+          python3 - <<'PY'
+          import json, datetime, sys, os
+          p = "updates.json"
+          if not os.path.exists(p):
+              print("FAIL: updates.json missing"); sys.exit(1)
+          d = json.load(open(p, encoding="utf-8"))
+          runs = d.get("runs_log") or []
+          if len(runs) < 2:
+              print("WARN: fewer than 2 recorded runs"); sys.exit(0)
+          def parse(s):
+              return datetime.datetime.strptime(s.split(" |")[0], "%d.%m.%Y %H:%M")
+          gaps = [(parse(b) - parse(a)).total_seconds() / 60.0 for a, b in zip(runs, runs[1:])]
+          worst = max(gaps)
+          print("runs=%d worst_gap_min=%.1f last=%s" % (len(runs), worst, d.get("last_run_msk")))
+          if worst > 15:
+              print("FAIL: gap %.1f min exceeds 15 min" % worst); sys.exit(1)
+          print("OK: update periodicity within 15 min")
+          PY
