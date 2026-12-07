@@ -1,17 +1,1 @@
-name: Heartbeat
-on:
-  schedule:
-    - cron: '*/5 * * * *'
-    worklow_dispatch:
-  permissions:
-  contents: write
-jobs:
-  beat:
-   runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout/v4
-        - name: Record heartbeat
-        run: echo "beat $((date -u +%FT)$z)" >> heartbat.log
-       - uses: stefanwzweifel/git-auto-commit-action/t‘
-        with:
-            commit_message: "heartbeat"
+bmFtZTogSGVhcnRiZWF0Cm9uOgogIHNjaGVkdWxlOgogICAgLSBjcm9uOiAnKi81ICogKiAqIConCiAgd3b3JrbG93X2Rpc3BhdGNoOgogIHBlcm1pc3Npb25zOgogIGNvbnRlbnRzOiB3cml0ZQpqb2JzOgogIGJlYXQ6CiAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXQvdjQKICAgICAgICAtIG5hbWU6IFJlY29yZCBoZWFydGJlYXQKICAgICAgICBydW46IGVjaG8gImJlYXQgJCgoZGF0ZSAtdSArJUZUKSR6KSIgPj4gaGVhcnRiYXQubG9nCiAgICAgICAgd2l0aCBjb25maWcgdXNlci5uYW1lICJzaHVtMjQtbWlycm9yLWJvdCIKICAgICAgICAgd2l0aCB1c2VyLmVtYWlsICJib3RAdXNlcnMubm9yZXBseS5naXRodWIuY29tIgogICAgICAgICAgZ2l0IGFkZCBoZWFydGJlYXQubG9nCiAgICAgICAgZ2l0IGNvbW1pdCAtbSAiaGVhcnRiZWF0ICQoZGF0ZSAtdSArJUZUKSR6IiB8fCB0cnVlCiAgICAgICAgZ2l0IHB1c2ggfHwgdHJ1ZQ==
