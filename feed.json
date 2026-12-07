@@ -2,18 +2,18 @@
  "ok": true,
  "channel": "@shum_24_7",
  "channel_url": "https://t.me/shum_24_7",
- "updated_at": "07.12.2026 18:44",
+ "updated_at": "07.12.2026 19:00",
  "window_hours": 48,
- "count": 79,
+ "count": 80,
  "metrics": {
-  "updated_at_msk": "07.12.2026 18:44",
+  "updated_at_msk": "07.12.2026 19:00",
   "window_hours": 48,
-  "posts_total": 79,
+  "posts_total": 80,
   "posts_editorial": 44,
-  "posts_direct": 35,
-  "editorial_share_pct": 55.7,
+  "posts_direct": 36,
+  "editorial_share_pct": 55.0,
   "editorial_target_pct": 70,
-  "visual_coverage_pct": 86.1,
+  "visual_coverage_pct": 86.2,
   "media_class_last10": {
    "real_event_photo": 5,
    "archive_photo": 0,
@@ -24,23 +24,53 @@
    "unclassified_legacy": 0
   },
   "media_class_last30": {
-   "real_event_photo": 6,
+   "real_event_photo": 7,
    "archive_photo": 0,
    "thematic_photo": 0,
-   "generated_image": 13,
+   "generated_image": 12,
    "agency_card_screenshot": 0,
    "no_media": 6,
    "unclassified_legacy": 5
   },
-  "real_event_photo_last30": 6,
+  "real_event_photo_last30": 7,
   "audience": {
    "subscribers": 5,
-   "views_24h": 147,
+   "views_24h": 149,
    "reactions": 4
   },
   "note": "Финансовая статистика и внутренняя техника (лимиты, расходы, состояние сбора, очередь, резерв, ошибки, дефекты) передаются владельцу по защищённому каналу."
  },
  "posts": [
+  {
+   "id": 85,
+   "headline": "Таганский суд Москвы проведет заочное слушание дела политолога Екатерины Шульман 8 декабря",
+   "body": "Шульман* обвиняется в участии в деятельности нежелательной иностранной организации. В отношении Шульман* по делу об участии в нежелательной организации заочно избрана мера пресечения в виде подписки о невыезде.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "судебные",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/sud-2136705752.html",
+   "published_at": "2026-12-07T15:54:23.342Z",
+   "published_at_msk": "07.12.2026 18:54",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796658263656_d9b6fc90a1.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/92",
+   "telegram_message_id": 92,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Шульман* обвиняется в участии в деятельности нежелательной иностранной организации. В отношении Шульман* по делу об участии в нежелательной организации заочно избрана мера пресечения в виде подписки о невыезде.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796658263656_d9b6fc90a1.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
   {
    "id": 84,
    "headline": "В МИД России заявили о гибели 235 мирных жителей в результате атак ВСУ в ноябре",
