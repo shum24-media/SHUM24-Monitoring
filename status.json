@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "updated_at_msk": "07.12.2026 18:36",
+ "metrics": {
+  "updated_at_msk": "07.12.2026 18:36",
+  "window_hours": 48,
+  "posts_total": 78,
+  "posts_editorial": 44,
+  "posts_direct": 34,
+  "editorial_share_pct": 56.4,
+  "editorial_target_pct": 70,
+  "visual_coverage_pct": 87.2,
+  "media_class_last10": {
+   "real_event_photo": 5,
+   "archive_photo": 0,
+   "thematic_photo": 0,
+   "generated_image": 5,
+   "agency_card_screenshot": 0,
+   "no_media": 0,
+   "unclassified_legacy": 0
+  },
+  "media_class_last30": {
+   "real_event_photo": 6,
+   "archive_photo": 0,
+   "thematic_photo": 0,
+   "generated_image": 13,
+   "agency_card_screenshot": 0,
+   "no_media": 5,
+   "unclassified_legacy": 6
+  },
+  "real_event_photo_last30": 6,
+  "audience": {
+   "subscribers": 5,
+   "views_24h": 146,
+   "reactions": 4
+  },
+  "note": "Финансовая статистика и внутренняя техника (лимиты, расходы, состояние сбора, очередь, резерв, ошибки, дефекты) передаются владельцу по защищённому каналу."
+ }
+}

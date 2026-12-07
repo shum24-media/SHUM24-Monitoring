@@ -1,0 +1,2914 @@
+{
+ "ok": true,
+ "channel": "@shum_24_7",
+ "channel_url": "https://t.me/shum_24_7",
+ "updated_at": "07.12.2026 18:36",
+ "window_hours": 48,
+ "count": 78,
+ "metrics": {
+  "updated_at_msk": "07.12.2026 18:36",
+  "window_hours": 48,
+  "posts_total": 78,
+  "posts_editorial": 44,
+  "posts_direct": 34,
+  "editorial_share_pct": 56.4,
+  "editorial_target_pct": 70,
+  "visual_coverage_pct": 87.2,
+  "media_class_last10": {
+   "real_event_photo": 5,
+   "archive_photo": 0,
+   "thematic_photo": 0,
+   "generated_image": 5,
+   "agency_card_screenshot": 0,
+   "no_media": 0,
+   "unclassified_legacy": 0
+  },
+  "media_class_last30": {
+   "real_event_photo": 6,
+   "archive_photo": 0,
+   "thematic_photo": 0,
+   "generated_image": 13,
+   "agency_card_screenshot": 0,
+   "no_media": 5,
+   "unclassified_legacy": 6
+  },
+  "real_event_photo_last30": 6,
+  "audience": {
+   "subscribers": 5,
+   "views_24h": 146,
+   "reactions": 4
+  },
+  "note": "Финансовая статистика и внутренняя техника (лимиты, расходы, состояние сбора, очередь, резерв, ошибки, дефекты) передаются владельцу по защищённому каналу."
+ },
+ "posts": [
+  {
+   "id": 83,
+   "headline": "Под никнеймом Белый Тигр. Принудивший подростка к самоубийству во время прямой трансляции",
+   "body": "Суд приговорил мужчину, принудившего 13-летнего подростка покончить с собой во время прямой трансляции и склонявшего десятки других детей к самоповреждениям, к девяти с половиной годам лишения свободы.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "судебные",
+   "source_name": "BBC Русская служба",
+   "source_url": "https://www.bbc.com/russian/articles/cmz748yg984ro?at_medium=RSS&at_campaign=rss",
+   "published_at": "2026-12-07T15:23:16.575Z",
+   "published_at_msk": "07.12.2026 18:23",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796656535650_1a024d35ff.webp",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/90",
+   "telegram_message_id": 90,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Суд приговорил мужчину, принудившего 13-летнего подростка покончить с собой во время прямой трансляции и склонявшего десятки других детей к самоповреждениям, к девяти с половиной годам лишения свободы.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796656535650_1a024d35ff.webp",
+    "kind": "photo",
+    "origin": "BBC Русская служба",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 82,
+   "headline": "Один из ведущих инвесторов в таджикскую экономику",
+   "body": "По данным ТАСС Экономика. В интервью ТАСС председатель Совета Федерации Валентина Матвиенко заявила, что Россия входит в число крупнейших инвесторов в экономику Таджикистана. Она подчеркнула, что помимо роста объёмов инвестиций следует усиливать совместное производство и технологическое взаимодействие.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "экономика",
+   "source_name": "ТАСС Экономика",
+   "source_url": "https://tass.ru/ekonomika/28391955",
+   "published_at": "2026-12-07T15:00:08.927Z",
+   "published_at_msk": "07.12.2026 18:00",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796647816725_841b959c07.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/89",
+   "telegram_message_id": 89,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 1,
+   "sources": [
+    {
+     "name": "ТАСС Экономика",
+     "url": "https://tass.ru/ekonomika/28391955",
+     "role": "primary"
+    }
+   ],
+   "text": "По данным ТАСС Экономика. В интервью ТАСС председатель Совета Федерации Валентина Матвиенко заявила, что Россия входит в число крупнейших инвесторов в экономику Таджикистана. Она подчеркнула, что помимо роста объёмов инвестиций следует усиливать совместное производство и технологическое взаимодействие.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 1,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796647816725_841b959c07.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Экономика",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 81,
+   "headline": "В Армавире из‑за аварии ограничили водоснабжение",
+   "body": "По данным ТАСС Общество. В Армавире произошла авария на сетях водоснабжения, в результате которой муниципальные службы объявили о частичном ограничении подачи воды. Событие зафиксировано в местных новостных сводках.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "катастрофы",
+   "source_name": "ТАСС Общество",
+   "source_url": "https://tass.ru/obschestvo/28391825",
+   "published_at": "2026-12-07T14:34:09.369Z",
+   "published_at_msk": "07.12.2026 17:34",
+   "photo_url": "https://shum24.spru.run/media/card_1796654048954_2rga53.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/88",
+   "telegram_message_id": 88,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 1,
+   "sources": [
+    {
+     "name": "ТАСС Общество",
+     "url": "https://tass.ru/obschestvo/28391825",
+     "role": "primary"
+    }
+   ],
+   "text": "По данным ТАСС Общество. В Армавире произошла авария на сетях водоснабжения, в результате которой муниципальные службы объявили о частичном ограничении подачи воды. Событие зафиксировано в местных новостных сводках.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 1,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796654048954_2rga53.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Общество",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 80,
+   "headline": "Джон Но прибудет в Токио: США требуют больший оборонный бюджет Японии",
+   "body": "помощник министра обороны США по вопросам безопасности в Индо‑Тихоокеанском регионе.\n\nЕго миссия — убедить японское правительство увеличить оборонные расходы. К 18 декабря Япония должна завершить пересмотр трёх ключевых документов по национальной безопасности, где будет определён уровень расходов на ближайшие пять лет. При этом в стране сохраняются сомнения относительно масштабного финансирования обороны.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "международная",
+   "source_name": "Коммерсантъ",
+   "source_url": "https://www.kommersant.ru/doc/9165375",
+   "published_at": "2026-12-07T14:15:25.332Z",
+   "published_at_msk": "07.12.2026 17:15",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796652762019_668007957b.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/87",
+   "telegram_message_id": 87,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "Коммерсантъ",
+     "url": "https://www.kommersant.ru/doc/9165375",
+     "role": "primary"
+    }
+   ],
+   "text": "помощник министра обороны США по вопросам безопасности в Индо‑Тихоокеанском регионе.\n\nЕго миссия — убедить японское правительство увеличить оборонные расходы. К 18 декабря Япония должна завершить пересмотр трёх ключевых документов по национальной безопасности, где будет определён уровень расходов на ближайшие пять лет. При этом в стране сохраняются сомнения относительно масштабного финансирования обороны.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 1,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796652762019_668007957b.jpg",
+    "kind": "photo",
+    "origin": "Коммерсантъ",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 79,
+   "headline": "После ЧП в ядерном центре Сарова США направили в Европу спецсамолет",
+   "body": "По информации российских госСМИ, после инцидента в российском ядерном центре в Сарове Соединенные Штаты перебросили в Европу самолет радиационного контроля и разведки.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "авиация",
+   "source_name": "DW (рус.)",
+   "source_url": "https://www.dw.com/ru/после-чп-в-ядерном-центре-сарова-сша-направили-в-европу-спецсамолет/a-80160199?maca=rus-rss-ru-all-1126-xml-mrss",
+   "published_at": "2026-12-07T14:06:07.557Z",
+   "published_at_msk": "07.12.2026 17:06",
+   "photo_url": "https://shum24.spru.run/media/card_1796652366971_mm8epl.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/86",
+   "telegram_message_id": 86,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "По информации российских госСМИ, после инцидента в российском ядерном центре в Сарове Соединенные Штаты перебросили в Европу самолет радиационного контроля и разведки.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796652366971_mm8epl.jpg",
+    "kind": "photo",
+    "origin": "DW (рус.)",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 78,
+   "headline": "Больницы выплатят 600 тысяч рублей семье девочки из Полярных Зорь",
+   "body": "Полярнозоринский районный суд обязал медицинские учреждения выплатить 600 тысяч рублей компенсации морального вреда несовершеннолетней пациентке и её родителям.\n\nПричиной стали нарушения, допущенные при лечении девочки в Полярных Зорях и Твери.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "судебные",
+   "source_name": "МК",
+   "source_url": "https://murmansk.mk.ru/social/2026/12/07/bolnicy-vyplatyat-600-tysyach-rubley-seme-devochki-iz-polyarnykh-zor-za-nekachestvennoe-lechenie.html",
+   "published_at": "2026-12-07T14:03:16.398Z",
+   "published_at_msk": "07.12.2026 17:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796652195620_d4p7zc.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/85",
+   "telegram_message_id": 85,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Полярнозоринский районный суд обязал медицинские учреждения выплатить 600 тысяч рублей компенсации морального вреда несовершеннолетней пациентке и её родителям.\n\nПричиной стали нарушения, допущенные при лечении девочки в Полярных Зорях и Твери.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796652195620_d4p7zc.jpg",
+    "kind": "photo",
+    "origin": "МК",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 77,
+   "headline": "Консерваторы Испании потребовали от кабинета подробный отчёт о бюджете",
+   "body": "По данным ТАСС Международная панорама: Консервативные силы в Испании направили кабинету министров официальный запрос. В документе запрашиваются сведения о текущем состоянии экономики, бюджете, управлении фондами ЕС, международных обязательствах и работе государственной администрации.\n\nОб этом сообщает испанская газета El Pais. Запрос оформлен в виде письма, адресованного правительству страны.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "международная",
+   "source_name": "ТАСС Международная панорама",
+   "source_url": "https://tass.ru/mezhdunarodnaya-panorama/28391341",
+   "published_at": "2026-12-07T13:50:16.797Z",
+   "published_at_msk": "07.12.2026 16:50",
+   "photo_url": "https://shum24.spru.run/media/card_1796651413006_glldu4.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/84",
+   "telegram_message_id": 84,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 1,
+   "sources": [
+    {
+     "name": "ТАСС Международная панорама",
+     "url": "https://tass.ru/mezhdunarodnaya-panorama/28391341",
+     "role": "primary"
+    }
+   ],
+   "text": "По данным ТАСС Международная панорама: Консервативные силы в Испании направили кабинету министров официальный запрос. В документе запрашиваются сведения о текущем состоянии экономики, бюджете, управлении фондами ЕС, международных обязательствах и работе государственной администрации.\n\nОб этом сообщает испанская газета El Pais. Запрос оформлен в виде письма, адресованного правительству страны.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 1,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796651413006_glldu4.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Международная панорама",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 76,
+   "headline": "Посол по особым поручениям министерства Родион Мирошник",
+   "body": "По данным ТАСС Политика: В ноябре от атак ВСУ погибли 235 мирных жителей России, сообщил Мирошник. Эти данные подтверждают РИА Новости.\n\nМирошник: пять сотрудников коммунальных служб погибли от атак ВСУ в ноябре.\n\nПод Белгородом число пострадавших при атаке ВСУ на автомобиль выросло до четырех.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "ТАСС Политика",
+   "source_url": "https://tass.ru/politika/28392195",
+   "published_at": "2026-12-07T13:45:57.443Z",
+   "published_at_msk": "07.12.2026 16:45",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796651152252_5d2964d3ab.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/83",
+   "telegram_message_id": 83,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 4,
+   "sources": [
+    {
+     "name": "ТАСС Политика",
+     "url": "https://tass.ru/politika/28392195",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/miroshnik-2136744285.html",
+     "role": "confirm"
+    }
+   ],
+   "text": "По данным ТАСС Политика: В ноябре от атак ВСУ погибли 235 мирных жителей России, сообщил Мирошник. Эти данные подтверждают РИА Новости.\n\nМирошник: пять сотрудников коммунальных служб погибли от атак ВСУ в ноябре.\n\nПод Белгородом число пострадавших при атаке ВСУ на автомобиль выросло до четырех.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796651152252_5d2964d3ab.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Политика",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 75,
+   "headline": "В Волгоградской области трое детей погибли при пожаре",
+   "body": "Тела погибших нашли при тушении пожара в частном доме.\n\n«Сегодня в ходе тушения пожара, произошедшего в одном из частных домовладений в селе Ковалевка Октябрьского района, обнаружены тела мужчины и троих детей», — говорится в сообщении ведомства в канале на платформе « Макс ».\n\nПроисшествия Волгоградская область Россия Следственный комитет России (СК РФ) Сетевое издание РИА Новости зарегистрировано в Федеральной службе по надзору в сфере связи, информационных технологий и массовых коммуникаций (Роскомнадзор) 08 апреля 2014 года.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/pozhar-2136750666.html",
+   "published_at": "2026-12-07T13:34:22.680Z",
+   "published_at_msk": "07.12.2026 16:34",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796650372573_2b9e8c64a5.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/82",
+   "telegram_message_id": 82,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Тела погибших нашли при тушении пожара в частном доме.\n\n«Сегодня в ходе тушения пожара, произошедшего в одном из частных домовладений в селе Ковалевка Октябрьского района, обнаружены тела мужчины и троих детей», — говорится в сообщении ведомства в канале на платформе « Макс ».\n\nПроисшествия Волгоградская область Россия Следственный комитет России (СК РФ) Сетевое издание РИА Новости зарегистрировано в Федеральной службе по надзору в сфере связи, информационных технологий и массовых коммуникаций (Роскомнадзор) 08 апреля 2014 года.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796650372573_2b9e8c64a5.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 74,
+   "headline": "В Ростове-на-Дону Ворошиловский районный суд признал сотрудника",
+   "body": "По данным Интерфакс Россия: В Ростове-на-Дону осудили сотрудника заправки Евгения Мышкина. Эти данные подтверждают МК.\n\nВ Ростове сотруднику АЗС вынесли приговор после пожара, в котором сгорели 19.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "политика",
+   "source_name": "Интерфакс Россия",
+   "source_url": "https://www.interfax.ru/russia/1133893",
+   "published_at": "2026-12-07T13:30:07.891Z",
+   "published_at_msk": "07.12.2026 16:30",
+   "photo_url": "https://shum24.spru.run/media/card_1796650207087_8lcu00.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/81",
+   "telegram_message_id": 81,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "Интерфакс Россия",
+     "url": "https://www.interfax.ru/russia/1133893",
+     "role": "primary"
+    },
+    {
+     "name": "МК",
+     "url": "https://rostov.mk.ru/social/2026/12/07/v-rostove-sotrudniku-azs-vynesli-prigovor-posle-pozhara-v-kotorom-sgoreli-19-mashin.html",
+     "role": "confirm"
+    }
+   ],
+   "text": "По данным Интерфакс Россия: В Ростове-на-Дону осудили сотрудника заправки Евгения Мышкина. Эти данные подтверждают МК.\n\nВ Ростове сотруднику АЗС вынесли приговор после пожара, в котором сгорели 19.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650207087_8lcu00.jpg",
+    "kind": "photo",
+    "origin": "Интерфакс Россия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 73,
+   "headline": "Дрон ВСУ убил тракториста в Белгородской области, подросток получил ранения",
+   "body": "По данным РИА Новости: 7 декабря в Белгородской области украинским дроном ВСУ поразил тракториста, мужчина умер на месте. В том же ударе пострадал подросток, получивший оглушённые травмы. Эти данные подтверждают 47news (Ленобласть).\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "политика",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/belgorodskaya-2136696383.html",
+   "published_at": "2026-12-07T13:18:17.198Z",
+   "published_at_msk": "07.12.2026 16:18",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796649237197_cc621a9fdf.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/80",
+   "telegram_message_id": 80,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 8,
+   "sources": [
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/belgorodskaya-2136696383.html",
+     "role": "primary"
+    },
+    {
+     "name": "47news (Ленобласть)",
+     "url": "https://47news.ru/articles/296767/",
+     "role": "confirm"
+    },
+    {
+     "name": "МК",
+     "url": "https://www.mk.ru/incident/2026/12/07/chislo-pogibshikh-pri-napadeniyakh-na-derevni-vyroslo-do-98-chelovek.html",
+     "role": "confirm"
+    },
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/proisshestviya/28391485",
+     "role": "confirm"
+    }
+   ],
+   "text": "По данным РИА Новости: 7 декабря в Белгородской области украинским дроном ВСУ поразил тракториста, мужчина умер на месте. В том же ударе пострадал подросток, получивший оглушённые травмы. Эти данные подтверждают 47news (Ленобласть).",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 4,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796649237197_cc621a9fdf.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 72,
+   "headline": "На Урале начали проверку из-за видеообращения сирот об отсутствии воды в доме",
+   "body": "Сироты в одном из домов на Урале разместили видеообращение, в котором сообщили об отсутствии горячей воды, единственном электрическом отоплении и промерзающих стенах.\n\nВ ответ органы начали проверку ситуации.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/proisshestviya/28391867",
+   "published_at": "2026-12-07T13:06:06.068Z",
+   "published_at_msk": "07.12.2026 16:06",
+   "photo_url": "https://shum24.spru.run/media/card_1796648765684_awt3eo.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/79",
+   "telegram_message_id": 79,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Сироты в одном из домов на Урале разместили видеообращение, в котором сообщили об отсутствии горячей воды, единственном электрическом отоплении и промерзающих стенах.\n\nВ ответ органы начали проверку ситуации.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796648765684_awt3eo.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 71,
+   "headline": "Их приговорили к срокам от 10 лет 1 месяца",
+   "body": "По данным ТАСС Происшествия: Меру пресечения в виде домашнего ареста избрали троим несовершеннолетним.\n\nНа Урале четверых подростков обвинили в хулиганстве с применением пиротехники.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/proisshestviya/28391689",
+   "published_at": "2026-12-07T13:05:12.263Z",
+   "published_at_msk": "07.12.2026 16:05",
+   "photo_url": "https://shum24.spru.run/media/card_1796648711936_1eb1o4.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/78",
+   "telegram_message_id": 78,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/proisshestviya/28391689",
+     "role": "primary"
+    }
+   ],
+   "text": "По данным ТАСС Происшествия: Меру пресечения в виде домашнего ареста избрали троим несовершеннолетним.\n\nНа Урале четверых подростков обвинили в хулиганстве с применением пиротехники.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 1,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796648711936_1eb1o4.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 70,
+   "headline": "CAS рассмотрит апелляцию чемпионки Wimbledon-2023 Вондроушовой на отстранение",
+   "body": "Спортивный арбитражный суд (CAS) рассмотрит апелляцию чешской теннисистки Маркеты Вондроушовой по делу о четырехлетней дисквалификации. Слушание состоится 12 февраля в Лозанне. ЕК продолжает готовить новые санкции против России.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "судебные",
+   "source_name": "Коммерсантъ",
+   "source_url": "https://www.kommersant.ru/doc/9165135",
+   "published_at": "2026-12-07T13:05:05.593Z",
+   "published_at_msk": "07.12.2026 16:05",
+   "photo_url": "https://shum24.spru.run/media/card_1796648705089_3hliw5.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/77",
+   "telegram_message_id": 77,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Спортивный арбитражный суд (CAS) рассмотрит апелляцию чешской теннисистки Маркеты Вондроушовой по делу о четырехлетней дисквалификации. Слушание состоится 12 февраля в Лозанне. ЕК продолжает готовить новые санкции против России.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796648705089_3hliw5.jpg",
+    "kind": "photo",
+    "origin": "Коммерсантъ",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 69,
+   "headline": "Пенсионерка из Нижнего Новгорода продала две квартиры",
+   "body": "По данным ТАСС Происшествия: Мошенники представлялись сотрудниками правоохранительных органов и угрожали женщине расправой над родственниками. Эти данные подтверждают Известия.\n\nДальнобойщик на фуре сбил сотрудника ГАИ в Нижнем Новгороде, пострадавший госпитализирован.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/proisshestviya/28391919",
+   "published_at": "2026-12-07T12:48:17.751Z",
+   "published_at_msk": "07.12.2026 15:48",
+   "photo_url": "https://shum24.spru.run/media/card_1796647697081_dlcors.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/76",
+   "telegram_message_id": 76,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/proisshestviya/28391919",
+     "role": "primary"
+    },
+    {
+     "name": "Известия",
+     "url": "https://iz.ru/2214761/2026-12-07/dalnoboishchik-na-fure-sbil-sotrudnika-gai-v-nizhnem-novgorode",
+     "role": "confirm"
+    }
+   ],
+   "text": "По данным ТАСС Происшествия: Мошенники представлялись сотрудниками правоохранительных органов и угрожали женщине расправой над родственниками. Эти данные подтверждают Известия.\n\nДальнобойщик на фуре сбил сотрудника ГАИ в Нижнем Новгороде, пострадавший госпитализирован.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796647697081_dlcors.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 68,
+   "headline": "В Рязанской области в результате пожара в доме найдены четыре погибших",
+   "body": "По данным ТАСС Происшествия: В пятницу в Рязанской области завершилась расчистка завалов после сильного пожара в жилом доме. При раскопках спасатели обнаружили останки четырёх человек. Эти данные подтверждают Google News: пожары.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/proisshestviya/28391901",
+   "published_at": "2026-12-07T12:33:23.006Z",
+   "published_at_msk": "07.12.2026 15:33",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/75",
+   "telegram_message_id": 75,
+   "post_type": "card",
+   "relevance": null,
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/proisshestviya/28391901",
+     "role": "primary"
+    },
+    {
+     "name": "Google News: пожары",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWEY0b2JveDV3M1NXN2w4V1VMN2hIdk5Cd0VGMGtDN0hzOWFiS0k5aUl0Y3Nkbl82ZVB3bmxHajhKSkdVdnFEeU4zV3FRb21wUTN6ZHB3eWZIOTJrWjc0cU5EMVhUdXdheUJKUkFBTGlRTzVjMm9ZWjVuNkRuSWRuWDlnQ05DWld6SWVvWmtkc2JibkNXaUw0c21sVlptR3k4b2NPME5WV01INmwyQllqM2ZXWU9EOGxfbzhiMFFyeUE1VUNGUE9n?oc=5",
+     "role": "confirm"
+    }
+   ],
+   "text": "По данным ТАСС Происшествия: В пятницу в Рязанской области завершилась расчистка завалов после сильного пожара в жилом доме. При раскопках спасатели обнаружили останки четырёх человек. Эти данные подтверждают Google News: пожары.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 67,
+   "headline": "В Липецкой области после смерти двух человек при пожаре завели дело",
+   "body": "В Липецкой области следователи возбудили уголовное дело после того, как в результате пожара погибли два мужчины.\n\nДля выяснения причин их смерти и возгорания назначены судебно‑медицинская и пожарно‑техническая экспертизы.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/proisshestviya/28391307",
+   "published_at": "2026-12-07T12:24:04.621Z",
+   "published_at_msk": "07.12.2026 15:24",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/74",
+   "telegram_message_id": 74,
+   "post_type": "photo",
+   "relevance": null,
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "В Липецкой области следователи возбудили уголовное дело после того, как в результате пожара погибли два мужчины.\n\nДля выяснения причин их смерти и возгорания назначены судебно‑медицинская и пожарно‑техническая экспертизы.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 66,
+   "headline": "Экс‑полковник МВД, отравившая подругу, получила «блатные» номера и умерла после задержания",
+   "body": "По данным Лента.ру: Отравление подруги произошло в одном из московских ресторанов, где подозреваемая использовала ядовитое вещество. Судебные материалы указывают, что женщина, ранее занимавшая должность полковника в МВД, познакомилась с жертвой через своего гражданского супруга. Эти данные подтверждают МК.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "Лента.ру",
+   "source_url": "https://lenta.ru/news/2026/12/07/otravivshaya-podrugu-eks-polkovnik-mvd-poluchila-blatnye-nomera-i-byla-sudima/",
+   "published_at": "2026-12-07T12:03:08.774Z",
+   "published_at_msk": "07.12.2026 15:03",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/68",
+   "telegram_message_id": 68,
+   "post_type": "card",
+   "relevance": null,
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 4,
+   "sources": [
+    {
+     "name": "Лента.ру",
+     "url": "https://lenta.ru/news/2026/12/07/otravivshaya-podrugu-eks-polkovnik-mvd-poluchila-blatnye-nomera-i-byla-sudima/",
+     "role": "primary"
+    },
+    {
+     "name": "МК",
+     "url": "https://www.mk.ru/incident/2026/12/07/eks-polkovnik-otravivshaya-podrugu-poznakomilas-s-ney-cherez-muzha.html",
+     "role": "confirm"
+    },
+    {
+     "name": "Известия",
+     "url": "https://iz.ru/2214776/2026-12-07/v-moskve-byvshaia-sotrudnitca-mvd-umerla-posle-zaderzhaniia-za-otravlenie-podrugi",
+     "role": "confirm"
+    }
+   ],
+   "text": "По данным Лента.ру: Отравление подруги произошло в одном из московских ресторанов, где подозреваемая использовала ядовитое вещество. Судебные материалы указывают, что женщина, ранее занимавшая должность полковника в МВД, познакомилась с жертвой через своего гражданского супруга. Эти данные подтверждают МК.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "Лента.ру",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 65,
+   "headline": "Мосгорсуд оставил проректора «Синергии» Михаила Ерофеева под домашним арестом",
+   "body": "По данным ТАСС Происшествия: Прокуроры требовали его заключения под стражу, однако суд оставил меру пресечения в виде домашнего ареста. Обвинения связаны с хищением почти 20 млн рублей, из которых 18 млн предназначались на создание онлайн‑курса повышения квалификации. Эти данные подтверждают Коммерсантъ.\n\nЕрофеев отрицает свою вину, а по версии следствия ему грозит до 10 лет лишения свободы. Дело рассматривается в рамках уголовного процесса по факту нарушения условий государственного контракта.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/proisshestviya/28391273",
+   "published_at": "2026-12-07T11:48:21.856Z",
+   "published_at_msk": "07.12.2026 14:48",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796643468003_42c272850b.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/67",
+   "telegram_message_id": 67,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 3,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/proisshestviya/28391273",
+     "role": "primary"
+    },
+    {
+     "name": "Коммерсантъ",
+     "url": "https://www.kommersant.ru/doc/9165186",
+     "role": "confirm"
+    },
+    {
+     "name": "Известия",
+     "url": "https://iz.ru/2214719/2026-12-07/mosgorsud-ostavil-pod-domashnim-arestom-prorektora-sinergii-erofeeva",
+     "role": "confirm"
+    }
+   ],
+   "text": "По данным ТАСС Происшествия: Прокуроры требовали его заключения под стражу, однако суд оставил меру пресечения в виде домашнего ареста. Обвинения связаны с хищением почти 20 млн рублей, из которых 18 млн предназначались на создание онлайн‑курса повышения квалификации. Эти данные подтверждают Коммерсантъ.\n\nЕрофеев отрицает свою вину, а по версии следствия ему грозит до 10 лет лишения свободы. Дело рассматривается в рамках уголовного процесса по факту нарушения условий государственного контракта.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796643468003_42c272850b.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 64,
+   "headline": "Заочно к 5,5 года лишения свободы приговорена журналистка Анна Монгайт",
+   "body": "По данным ТАСС: Приговор был вынесен после признания её статусом иноагента в Российской Федерации. Эти данные подтверждают RT на русском.\n\nПомимо лишения свободы, ей запрещено размещать информацию в интернете и администрировать сайты или каналы. По решению суда она также внесена в перечень террористов и экстремистов Росфинмониторинга.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "судебные",
+   "source_name": "Telegram: ТАСС",
+   "source_url": "https://t.me/tass_agency/409359",
+   "published_at": "2026-12-07T11:33:13.413Z",
+   "published_at_msk": "07.12.2026 14:33",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796642543705_a2985c07cd.png",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/66",
+   "telegram_message_id": 66,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 6,
+   "sources": [
+    {
+     "name": "Telegram: ТАСС",
+     "url": "https://t.me/tass_agency/409359",
+     "role": "primary"
+    },
+    {
+     "name": "RT на русском",
+     "url": "https://russiatoday.ru/russia/news/1719496-inoagent-mongait-zaochnyi-prigovor?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "role": "confirm"
+    },
+    {
+     "name": "Известия",
+     "url": "https://iz.ru/2214721/2026-12-07/zhurnalistke-dozhdia-mongait-dobavili-shest-mesiatcev-zakliucheniia",
+     "role": "confirm"
+    },
+    {
+     "name": "Telegram: Ведомости",
+     "url": "https://t.me/vedomosti/89920",
+     "role": "confirm"
+    }
+   ],
+   "text": "По данным ТАСС: Приговор был вынесен после признания её статусом иноагента в Российской Федерации. Эти данные подтверждают RT на русском.\n\nПомимо лишения свободы, ей запрещено размещать информацию в интернете и администрировать сайты или каналы. По решению суда она также внесена в перечень террористов и экстремистов Росфинмониторинга.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 4,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796642543705_a2985c07cd.png",
+    "kind": "photo",
+    "origin": "Telegram: ТАСС",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 63,
+   "headline": "Мишустин передал от Путина президенту Таджикистана Рахмону пожелания",
+   "body": "путин, не присутствуя на встрече, поручил Мишустину передать свои слова поддержки. Эти данные подтверждают ТАСС Политика.\n\nВ разговоре также присутствовал председатель Национального совета Высшего собрания Таджикистана Рустам Эмоми, который возглавляет высший законодательный орган страны. Его участие было отмечено в официальных сообщениях.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "политика",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/mishustin-2136698885.html",
+   "published_at": "2026-12-07T11:18:07.830Z",
+   "published_at_msk": "07.12.2026 14:18",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796641748324_04053f3b61.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/65",
+   "telegram_message_id": 65,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/mishustin-2136698885.html",
+     "role": "primary"
+    },
+    {
+     "name": "ТАСС Политика",
+     "url": "https://tass.ru/politika/28391501",
+     "role": "confirm"
+    }
+   ],
+   "text": "путин, не присутствуя на встрече, поручил Мишустину передать свои слова поддержки. Эти данные подтверждают ТАСС Политика.\n\nВ разговоре также присутствовал председатель Национального совета Высшего собрания Таджикистана Рустам Эмоми, который возглавляет высший законодательный орган страны. Его участие было отмечено в официальных сообщениях.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796641748324_04053f3b61.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 62,
+   "headline": "Семерых болельщиков арестовали на 12–15 суток за беспорядки на матче «Торпедо»",
+   "body": "Симоновский суд Москвы признал семерых футбольных болельщиков виновными в нарушениях общественного порядка на стадионе во время матча между командами «Торпедо» -« СКА-Хабаровск», сообщили в пресс-службе Мосгорсуда в понедельник.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "спорт",
+   "source_name": "Интерфакс Спорт",
+   "source_url": "https://www.sport-interfax.ru/1133828",
+   "published_at": "2026-12-07T11:03:40.854Z",
+   "published_at_msk": "07.12.2026 14:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796650931448_m9db0l.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/64",
+   "telegram_message_id": 64,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Симоновский суд Москвы признал семерых футбольных болельщиков виновными в нарушениях общественного порядка на стадионе во время матча между командами «Торпедо» -« СКА-Хабаровск», сообщили в пресс-службе Мосгорсуда в понедельник.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650931448_m9db0l.jpg",
+    "kind": "photo",
+    "origin": "Интерфакс Спорт",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 61,
+   "headline": "Путин проведет совещание с администрацией перед предстоящей прямой линией",
+   "body": "Министр информации Дмитрий Песков сообщил, какие вопросы волнуют россиян перед эфиром. Он назвал наиболее актуальные темы, среди которых экономические и социальные проблемы. Количество вопросов по предпринимательству в этом году не раскрывается. Эти данные подтверждают РИА Новости.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "экономика",
+   "source_name": "ТАСС Экономика",
+   "source_url": "https://tass.ru/ekonomika/28391411",
+   "published_at": "2026-12-07T10:48:11.123Z",
+   "published_at_msk": "07.12.2026 13:48",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796640294531_cab06f8b7c.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/63",
+   "telegram_message_id": 63,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 13,
+   "sources": [
+    {
+     "name": "ТАСС Экономика",
+     "url": "https://tass.ru/ekonomika/28391411",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/liniya-2136690568.html",
+     "role": "confirm"
+    }
+   ],
+   "text": "Министр информации Дмитрий Песков сообщил, какие вопросы волнуют россиян перед эфиром. Он назвал наиболее актуальные темы, среди которых экономические и социальные проблемы. Количество вопросов по предпринимательству в этом году не раскрывается. Эти данные подтверждают РИА Новости.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796640294531_cab06f8b7c.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Экономика",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 60,
+   "headline": "В Шебекине FPV‑дрон убил женщину, атаковав её автомобиль",
+   "body": "В Шебекине FPV-дрон атаковал автомобиль, женщина погибла на месте от ран, сообщил оперштаб Белгородской области. Лечиться он будет в Белгороде. При взрыве второго дрона разбито стекло микроавтобуса.\n\nВ селе Ржевка Шебекинского округа при взрыве дрона посекло окна частного дома и перебило линию электропередачи.\n\nВ Шебекинскую ЦРБ самостоятельно обратился мужчина, который получил непроникающее осколочное ранение грудной клетки в результате атаки FPV-дрона на автомобиль в селе Вознесеновка. Лечение он продолжит в стационаре. В Белгородском округе FPV-дрон ударил по частному дому в селе Черемошное и пробил крышу. В Грайвороне в результате детонации дрона повреждено остекление квартиры многоквартирного дома.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "Интерфакс",
+   "source_url": "https://www.interfax.ru/russia/1133800",
+   "published_at": "2026-12-07T10:33:09.573Z",
+   "published_at_msk": "07.12.2026 13:33",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/62",
+   "telegram_message_id": 62,
+   "post_type": "card",
+   "relevance": null,
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "В Шебекине FPV-дрон атаковал автомобиль, женщина погибла на месте от ран, сообщил оперштаб Белгородской области. Лечиться он будет в Белгороде. При взрыве второго дрона разбито стекло микроавтобуса.\n\nВ селе Ржевка Шебекинского округа при взрыве дрона посекло окна частного дома и перебило линию электропередачи.\n\nВ Шебекинскую ЦРБ самостоятельно обратился мужчина, который получил непроникающее осколочное ранение грудной клетки в результате атаки FPV-дрона на автомобиль в селе Вознесеновка. Лечение он продолжит в стационаре. В Белгородском округе FPV-дрон ударил по частному дому в селе Черемошное и пробил крышу. В Грайвороне в результате детонации дрона повреждено остекление квартиры многоквартирного дома.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "Интерфакс",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 59,
+   "headline": "Летающий автомобиль Aridge совершил первый публичный полёт",
+   "body": "Компания Aridge успешно продемонстрировала полёт своего летающего автомобиля.\n\nПосле этого был подписан меморандум о взаимопонимании с авиакомпанией Garuda Indonesia.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "экономика",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/ekonomika/28390463",
+   "published_at": "2026-12-07T10:18:17.656Z",
+   "published_at_msk": "07.12.2026 13:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796638697157_6mikpn.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/61",
+   "telegram_message_id": 61,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Компания Aridge успешно продемонстрировала полёт своего летающего автомобиля.\n\nПосле этого был подписан меморандум о взаимопонимании с авиакомпанией Garuda Indonesia.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796638697157_6mikpn.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 58,
+   "headline": "Задержки в Екатеринбурге, перевод рейсов в Казани",
+   "body": "В аэропорту Екатеринбурга задерживаются свыше 50 рейсов, три из них отменены. В Казани все внутренние рейсы перенесены в новый терминал. Эти данные подтверждают Интерфакс Россия.\n\nВ Тюмени Росавиация ввела ограничения на прием и выпуск самолетов, а затем приостановила их полностью.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "экономика",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/ekonomika/28391039",
+   "published_at": "2026-12-07T10:03:09.550Z",
+   "published_at_msk": "07.12.2026 13:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796637788896_7sj76x.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/60",
+   "telegram_message_id": 60,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 5,
+   "sources": [
+    {
+     "name": "ТАСС Экономика",
+     "url": "https://tass.ru/ekonomika/28391039",
+     "role": "primary"
+    },
+    {
+     "name": "Интерфакс Россия",
+     "url": "https://www.interfax.ru/russia/1133799",
+     "role": "confirm"
+    }
+   ],
+   "text": "В аэропорту Екатеринбурга задерживаются свыше 50 рейсов, три из них отменены. В Казани все внутренние рейсы перенесены в новый терминал. Эти данные подтверждают Интерфакс Россия.\n\nВ Тюмени Росавиация ввела ограничения на прием и выпуск самолетов, а затем приостановила их полностью.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796637788896_7sj76x.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 57,
+   "headline": "В Омской области три человека погибли, еще двое пострадали в ДТП",
+   "body": "На 117‑м км дороги Бакбасар‑Азова‑Шербакуль‑Полтавка водитель Chevrolet Niva при обгоне врезался в встречный Hyundai Solaris, после чего задел «Газель».\n\nВ результате аварии скончались 61‑летний водитель Niva, 51‑летний водитель Solaris и его 46‑летняя пассажирка. Травмами различной тяжести госпитализированы 59‑летняя пассажирка Niva и 3‑летний ребёнок, находившийся в детском удерживающем кресле Solaris. На место выехал прокурор Шербакульского района Денис Завгороднев.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "❗",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/dtp-2136645960.html",
+   "published_at": "2026-12-07T09:33:17.054Z",
+   "published_at_msk": "07.12.2026 12:33",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796635308087_ad394f9a44.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/59",
+   "telegram_message_id": 59,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "На 117‑м км дороги Бакбасар‑Азова‑Шербакуль‑Полтавка водитель Chevrolet Niva при обгоне врезался в встречный Hyundai Solaris, после чего задел «Газель».\n\nВ результате аварии скончались 61‑летний водитель Niva, 51‑летний водитель Solaris и его 46‑летняя пассажирка. Травмами различной тяжести госпитализированы 59‑летняя пассажирка Niva и 3‑летний ребёнок, находившийся в детском удерживающем кресле Solaris. На место выехал прокурор Шербакульского района Денис Завгороднев.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796635308087_ad394f9a44.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 56,
+   "headline": "Женщина и мужчина погибли при атаках дронов под Белгородом",
+   "body": "В Шебекинском округе Белгородской области беспилотники атаковали транспорт: погибла женщина, ещё двое мужчин получили ранения. Об этом 7 декабря сообщил оперативный штаб региона.\n\nВ Грайвороне при детонации дрона погиб мужчина, его супруга с осколочными ранениями бедра доставлена в Грайворонскую ЦРБ.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "Google News: пожары",
+   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNWFybjRLaEJjMUh5YnhpWUdoUDNia245RDNCeGtmWWhmNFBLQ0dxNlE5VEV4V3ZnM2lsbWpsTk5vRmlPVHROSDE1ZU52YVdRbjVBdlZhSlM0SUVINk5YaTg5eXpMYm1kaXNfX29IRlBFRW1kOWhfZGJtaTdPREJvV0U5RmRwc055WlFJUTFJekFRYVFfdXdJdWZtUFhFcUtHNTB1SXNWQUgzLXRwLWFrTjdMMDBUQVU",
+   "published_at": "2026-12-07T09:18:10.199Z",
+   "published_at_msk": "07.12.2026 12:18",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/58",
+   "telegram_message_id": 58,
+   "post_type": "card",
+   "relevance": null,
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 6,
+   "sources": [
+    {
+     "name": "Google News: пожары",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNWFybjRLaEJjMUh5YnhpWUdoUDNia245RDNCeGtmWWhmNFBLQ0dxNlE5VEV4V3ZnM2lsbWpsTk5vRmlPVHROSDE1ZU52YVdRbjVBdlZhSlM0SUVINk5YaTg5eXpMYm1kaXNfX29IRlBFRW1kOWhfZGJtaTdPREJvV0U5RmRwc055WlFJUTFJekFRYVFfdXdJdWZtUFhFcUtHNTB1SXNWQUgzLXRwLWFrTjdMMDBUQVU?oc=5",
+     "role": "primary"
+    },
+    {
+     "name": "RT на русском",
+     "url": "https://russiatoday.ru/ussr/news/1719470-pogibshii-bpla-vsu?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "role": "confirm"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/vsu-2136649134.html",
+     "role": "confirm"
+    },
+    {
+     "name": "Известия",
+     "url": "https://iz.ru/2214657/v-belgorodskoi-oblasti-muzhchina-pogib-pri-atake-drona-vsu-izi",
+     "role": "confirm"
+    }
+   ],
+   "text": "В Шебекинском округе Белгородской области беспилотники атаковали транспорт: погибла женщина, ещё двое мужчин получили ранения. Об этом 7 декабря сообщил оперативный штаб региона.\n\nВ Грайвороне при детонации дрона погиб мужчина, его супруга с осколочными ранениями бедра доставлена в Грайворонскую ЦРБ.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 4,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "Google News: пожары",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 55,
+   "headline": "Захарова прокомментировала слова Штайнмайера",
+   "body": "Мария Захарова заявила, что рост неонацизма, антисемитизма и русофобии в Германии — результат политики местных властей. Она прокомментировала слова президента ФРГ Штайнмайера о том, что евреи в стране боятся больше, чем когда-либо за многие годы.\n\nДипломат отметила, что с 2022 года Германия на Генассамблее голосует против резолюции о борьбе с героизацией нацизма.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "политика",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/politika/28390701",
+   "published_at": "2026-12-07T09:03:14.757Z",
+   "published_at_msk": "07.12.2026 12:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796634194078_e8px7e.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/57",
+   "telegram_message_id": 57,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 3,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/politika/28390701",
+     "role": "primary"
+    },
+    {
+     "name": "Лента.ру",
+     "url": "https://lenta.ru/news/2026/12/07/stalo-izvestno-o-vozmozhnom-prihode-krayne-pravyh-k-vlasti-v-germanii/",
+     "role": "confirm"
+    }
+   ],
+   "text": "Мария Захарова заявила, что рост неонацизма, антисемитизма и русофобии в Германии — результат политики местных властей. Она прокомментировала слова президента ФРГ Штайнмайера о том, что евреи в стране боятся больше, чем когда-либо за многие годы.\n\nДипломат отметила, что с 2022 года Германия на Генассамблее голосует против резолюции о борьбе с героизацией нацизма.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796634194078_e8px7e.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 54,
+   "headline": "В Днепропетровске прогремели взрывы на фоне воздушной тревоги",
+   "body": "Воздушная тревога 7 декабря объявлена в Днепропетровской области и ряде других регионов Украины. В Днепропетровске в это время прогремели взрывы.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Происшествия",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/dnepropetrovsk-2136641696.html",
+   "published_at": "2026-12-07T08:48:38.706Z",
+   "published_at_msk": "07.12.2026 11:48",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796632872858_c31e21b151.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/56",
+   "telegram_message_id": 56,
+   "post_type": "photo",
+   "relevance": "event",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 4,
+   "sources": [
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/dnepropetrovsk-2136641696.html",
+     "role": "primary"
+    },
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/proisshestviya/28390827",
+     "role": "confirm"
+    },
+    {
+     "name": "RT на русском",
+     "url": "https://russiatoday.ru/ussr/news/1719458-dnepropetrovsk-vzryv-vozdushnaya-trevoga?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "role": "confirm"
+    }
+   ],
+   "text": "Воздушная тревога 7 декабря объявлена в Днепропетровской области и ряде других регионов Украины. В Днепропетровске в это время прогремели взрывы.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796632872858_c31e21b151.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "event",
+    "license_basis": "фото с места события"
+   }
+  },
+  {
+   "id": 53,
+   "headline": "Пожар в частном доме в Орске унёс жизни двух человек",
+   "body": "В Орске произошёл пожар в частном доме, в результате которого погибли два человека.\n\nПлощадь возгорания составила около 80 квадратных метров.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Происшествия",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/proisshestviya/28390279",
+   "published_at": "2026-12-07T08:34:16.476Z",
+   "published_at_msk": "07.12.2026 11:34",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/55",
+   "telegram_message_id": 55,
+   "post_type": "photo",
+   "relevance": null,
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 4,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/proisshestviya/28390279",
+     "role": "primary"
+    },
+    {
+     "name": "Google News: пожары",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2ZLUmU5Zm5FcllxLWwxbE40WG91ck5KNjhPaHd0dTB0ZWRCZ1JENjhPamZUelFCLUdiMVB0ZUFLcElGck9MTDd2aUtNNS1fMjhNbE0xUkdta25FMDVOU1lmakxlM0p3REszRllXNEc1V3FYb0t6My1hWUQ3aXRUeDRIN3V4TkJRbE0zZm9B?oc=5",
+     "role": "confirm"
+    }
+   ],
+   "text": "В Орске произошёл пожар в частном доме, в результате которого погибли два человека.\n\nПлощадь возгорания составила около 80 квадратных метров.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 52,
+   "headline": "Пожар в порту Роттердама из-за утечки на водородном трубопроводе",
+   "body": "Прилегающая территория промышленно-портовой зоны оцеплена, на месте работают многочисленные экстренные службы. Перекрытие дорог приведет к серьезным транспортным заторам и перебоям в движении в окрестностях Роттердама, особенно на автомагистрали A15.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "🚨",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/rotterdam-2136629354.html",
+   "published_at": "2026-12-07T08:18:09.976Z",
+   "published_at_msk": "07.12.2026 11:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796650931127_yapn3j.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/54",
+   "telegram_message_id": 54,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Прилегающая территория промышленно-портовой зоны оцеплена, на месте работают многочисленные экстренные службы. Перекрытие дорог приведет к серьезным транспортным заторам и перебоям в движении в окрестностях Роттердама, особенно на автомагистрали A15.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650931127_yapn3j.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 51,
+   "headline": "Кошка спасла женщину от пожара в Магадане",
+   "body": "В Магадане домашняя кошка спасла жизнь своей 56-летней хозяйки.\n\nГромким мяуканьем она разбудила женщину, спавшую во время возгорания в частном доме на улице Камчатской.\n\nПроснувшись, хозяйка заметила пламя возле электрической розетки.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Происшествия",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/proisshestviya/28390149",
+   "published_at": "2026-12-07T08:03:16.494Z",
+   "published_at_msk": "07.12.2026 11:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796630595567_5ocbbg_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/53",
+   "telegram_message_id": 53,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 3,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/proisshestviya/28390149",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/koshka-2136591428.html",
+     "role": "confirm"
+    },
+    {
+     "name": "Известия",
+     "url": "https://iz.ru/2214618/2026-12-07/v-magadane-koshka-razbudila-khoziaiku-i-spasla-ee-ot-pozhara",
+     "role": "confirm"
+    }
+   ],
+   "text": "В Магадане домашняя кошка спасла жизнь своей 56-летней хозяйки.\n\nГромким мяуканьем она разбудила женщину, спавшую во время возгорания в частном доме на улице Камчатской.\n\nПроснувшись, хозяйка заметила пламя возле электрической розетки.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796630595567_5ocbbg_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 50,
+   "headline": "Глебов: игрокам «Динамо» необходим отдых перед",
+   "body": "Футболисты московского клуба «Динамо», которые ушли на зимний перерыв, являются лидерами чемпионата России.\n\nПо мнению Глебова, им нужно хорошо отдохнуть перед продолжением сезона.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "спорт",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/sport/28390295",
+   "published_at": "2026-12-07T07:48:18.278Z",
+   "published_at_msk": "07.12.2026 10:48",
+   "photo_url": "https://shum24.spru.run/media/card_1796629697559_o54771_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/52",
+   "telegram_message_id": 52,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Футболисты московского клуба «Динамо», которые ушли на зимний перерыв, являются лидерами чемпионата России.\n\nПо мнению Глебова, им нужно хорошо отдохнуть перед продолжением сезона.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796629697559_o54771_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 49,
+   "headline": "Иностранца в Ивановской области задержали за подготовку подрыва ТЭК",
+   "body": "Задержанного заключили под стражу, о чём сообщил Центр общественных связей ФСБ. По версии ведомства, иностранный гражданин готовил подрыв объекта топливно-энергетического комплекса в Ивановской области по заданию украинских спецслужб.\n\nДата задержания и статья, которую ему вменяют, не назывались.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Происшествия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/proisshestviya/28390489",
+   "published_at": "2026-12-07T07:33:08.343Z",
+   "published_at_msk": "07.12.2026 10:33",
+   "photo_url": "https://shum24.spru.run/media/card_1796628787320_c2iov9_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/51",
+   "telegram_message_id": 51,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 3,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/proisshestviya/28390489",
+     "role": "primary"
+    },
+    {
+     "name": "Коммерсантъ",
+     "url": "https://www.kommersant.ru/doc/9164990",
+     "role": "confirm"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/terakt-2136614246.html",
+     "role": "confirm"
+    }
+   ],
+   "text": "Задержанного заключили под стражу, о чём сообщил Центр общественных связей ФСБ. По версии ведомства, иностранный гражданин готовил подрыв объекта топливно-энергетического комплекса в Ивановской области по заданию украинских спецслужб.\n\nДата задержания и статья, которую ему вменяют, не назывались.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796628787320_c2iov9_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 48,
+   "headline": "ФСБ задержала в Иваново иностранца при закладке бомб на объекте энергетики",
+   "body": "предотвращена попытка диверсионно-террористического акта на объекте топливно-энергетического комплекса Ивановской области.\n\nИностранный гражданин 1981 года рождения неоднократно появлялся в районе газораспределительной станции в Иваново и вёл разведку.\n\nЗадокументировано изъятие им из тайника двух взрывных устройств; в момент закладки ВУ на объекте энергетики его задержали сотрудники ФСБ. Задержанный дал признательные показания о сотрудничестве с украинскими спецслужбами. Возбуждено уголовное дело по ч. 3 ст. 30, ч. 2 ст. 281 УК РФ (покушение на диверсию), избрана мера пресечения — заключение под стражу. Дополнительно решается вопрос о квалификации по ч. 3 ст. 222.1, ч. 3 ст. 223.1 и ст. 276 УК РФ.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "ЧП",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/fsb-2136608671.html",
+   "published_at": "2026-12-07T07:18:08.817Z",
+   "published_at_msk": "07.12.2026 10:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796650930837_812e5x.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/50",
+   "telegram_message_id": 50,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "предотвращена попытка диверсионно-террористического акта на объекте топливно-энергетического комплекса Ивановской области.\n\nИностранный гражданин 1981 года рождения неоднократно появлялся в районе газораспределительной станции в Иваново и вёл разведку.\n\nЗадокументировано изъятие им из тайника двух взрывных устройств; в момент закладки ВУ на объекте энергетики его задержали сотрудники ФСБ. Задержанный дал признательные показания о сотрудничестве с украинскими спецслужбами. Возбуждено уголовное дело по ч. 3 ст. 30, ч. 2 ст. 281 УК РФ (покушение на диверсию), избрана мера пресечения — заключение под стражу. Дополнительно решается вопрос о квалификации по ч. 3 ст. 222.1, ч. 3 ст. 223.1 и ст. 276 УК РФ.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650930837_812e5x.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 47,
+   "headline": "МВД предупреждает о мошеннических схемах с сообщениями от начальства",
+   "body": "В МВД России сообщили о распространённой мошеннической схеме, в которой используются поддельные учётные записи руководителей организаций в мессенджерах. Аферисты отправляют сотрудникам сообщения о проверках или поручениях, а затем ссылаются на занятость начальника и предупреждают о предстоящем звонке от якобы куратора или представителя службы безопасности.\n\nСреди признаков мошенничества — отсутствие истории переписки, сообщения с незнакомой учётной записи и избегание телефонного разговора. Также в МВД напомнили о подозрительных электронных письмах и СМС с призывами к финансовым действиям.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Общество",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/obschestvo/28390309",
+   "published_at": "2026-12-07T07:04:45.255Z",
+   "published_at_msk": "07.12.2026 10:04",
+   "photo_url": "https://shum24.spru.run/media/card_1796627059245_3pg5zc_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/48",
+   "telegram_message_id": 48,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 6,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/obschestvo/28390309",
+     "role": "primary"
+    },
+    {
+     "name": "Коммерсантъ",
+     "url": "https://www.kommersant.ru/doc/9164903",
+     "role": "confirm"
+    },
+    {
+     "name": "Известия",
+     "url": "https://iz.ru/2214616/v-mvd-rasskazali-o-sposobakh-raspoznat-moshennikov-v-elektronnoi-perepiske",
+     "role": "confirm"
+    }
+   ],
+   "text": "В МВД России сообщили о распространённой мошеннической схеме, в которой используются поддельные учётные записи руководителей организаций в мессенджерах. Аферисты отправляют сотрудникам сообщения о проверках или поручениях, а затем ссылаются на занятость начальника и предупреждают о предстоящем звонке от якобы куратора или представителя службы безопасности.\n\nСреди признаков мошенничества — отсутствие истории переписки, сообщения с незнакомой учётной записи и избегание телефонного разговора. Также в МВД напомнили о подозрительных электронных письмах и СМС с призывами к финансовым действиям.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796627059245_3pg5zc_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 46,
+   "headline": "Летчик-испытатель Сергей Богдан: мои ученики из Китая уже стали генералами",
+   "body": "Герой России, заслуженный летчик-испытатель, шеф-пилот ОКБ Сухого в составе ОАК (входит в госкорпорацию «Ростех») Сергей Богдан примет участие в авиасалоне Airshow China 2026 в Чжухае в качестве гостя. В интервью ТАСС он рассказал, почему считает истребитель пятого поколения Су-57 вершиной авиастроительной отрасли, поделился эмоциями перед авиашоу, а также назвал город, в котором любит пилотировать больше всего.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/interviews/28381983",
+   "published_at": "2026-12-07T06:48:44.875Z",
+   "published_at_msk": "07.12.2026 09:48",
+   "photo_url": "https://shum24.spru.run/media/card_1796626118814_y6e9sr_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/47",
+   "telegram_message_id": 47,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Герой России, заслуженный летчик-испытатель, шеф-пилот ОКБ Сухого в составе ОАК (входит в госкорпорацию «Ростех») Сергей Богдан примет участие в авиасалоне Airshow China 2026 в Чжухае в качестве гостя. В интервью ТАСС он рассказал, почему считает истребитель пятого поколения Су-57 вершиной авиастроительной отрасли, поделился эмоциями перед авиашоу, а также назвал город, в котором любит пилотировать больше всего.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796626118814_y6e9sr_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 45,
+   "headline": "МВД назвало признаки влияния мошенников на детей",
+   "body": "ребёнок, который попал под влияние мошенников, становится скрытным и тревожным, получает много звонков от неизвестных.\n\nНа влияние злоумышленников может указывать появление у ребёнка новых знакомых в интернете. Он начинает говорить о «секретной операции» или «лёгком заработке», скрывает финансовые операции, просит банковскую карту родителей и пытается снять или передать деньги.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "🚨",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/mvd-2136601002.html",
+   "published_at": "2026-12-07T06:33:11.828Z",
+   "published_at_msk": "07.12.2026 09:33",
+   "photo_url": "https://shum24.spru.run/media/card_1796650930521_ol4ojb.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/46",
+   "telegram_message_id": 46,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "ребёнок, который попал под влияние мошенников, становится скрытным и тревожным, получает много звонков от неизвестных.\n\nНа влияние злоумышленников может указывать появление у ребёнка новых знакомых в интернете. Он начинает говорить о «секретной операции» или «лёгком заработке», скрывает финансовые операции, просит банковскую карту родителей и пытается снять или передать деньги.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650930521_ol4ojb.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 44,
+   "headline": "«Север» за сутки уничтожил 81 беспилотник ВСУ под Сумами",
+   "body": "противник применяет беспилотники для разведки, корректировки огня и нанесения огневого поражения, рассказал командир батальона с позывным Седой. Расчеты группировки «Север» за сутки уничтожили 81 дрон ВСУ на сумском направлении.\n\nОхота на украинские беспилотники не прекращается ни днем, ни ночью: расчеты «Севера» дежурят круглосуточно.\n\nЮжная группировка войск уничтожила 39 пунктов управления БПЛА ВСУ и ликвидировала более 150 военнослужащих противника.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Армия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/armiya-i-opk/28390249",
+   "published_at": "2026-12-07T06:18:12.081Z",
+   "published_at_msk": "07.12.2026 09:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796624291153_8d3nyk_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/45",
+   "telegram_message_id": 45,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 19,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/armiya-i-opk/28390249",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/rossiya-2136598405.html",
+     "role": "confirm"
+    }
+   ],
+   "text": "противник применяет беспилотники для разведки, корректировки огня и нанесения огневого поражения, рассказал командир батальона с позывным Седой. Расчеты группировки «Север» за сутки уничтожили 81 дрон ВСУ на сумском направлении.\n\nОхота на украинские беспилотники не прекращается ни днем, ни ночью: расчеты «Севера» дежурят круглосуточно.\n\nЮжная группировка войск уничтожила 39 пунктов управления БПЛА ВСУ и ликвидировала более 150 военнослужащих противника.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796624291153_8d3nyk_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 43,
+   "headline": "Маск: через 10–15 лет ИИ станет умнее всего человечества",
+   "body": "Основатель SpaceX Илон Маск назвал преждевременным разговор о крахе биткойна: криптовалюта, по его словам, будет актуальна «ещё долгое время». Конкретных цифр по курсу и сроков разворота рынка он не привёл.\n\nОтдельно предприниматель высказался об искусственном интеллекте: через 10–15 лет, по его прогнозу. ИИ превзойдёт по уровню всё человечество. Сравнение идёт не с отдельной моделью или отраслью, а со всеми людьми вместе.\n\nОба тезиса Маска касаются долгосрочных ставок на технологии — криптовалют и искусственного интеллекта. Место и дата, где прозвучали заявления, не названы.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "технологии",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/obschestvo/28390167",
+   "published_at": "2026-12-07T06:03:13.359Z",
+   "published_at_msk": "07.12.2026 09:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796623392186_nyclgf_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/44",
+   "telegram_message_id": 44,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 4,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/obschestvo/28390167",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/mask-2136590020.html",
+     "role": "confirm"
+    }
+   ],
+   "text": "Основатель SpaceX Илон Маск назвал преждевременным разговор о крахе биткойна: криптовалюта, по его словам, будет актуальна «ещё долгое время». Конкретных цифр по курсу и сроков разворота рынка он не привёл.\n\nОтдельно предприниматель высказался об искусственном интеллекте: через 10–15 лет, по его прогнозу. ИИ превзойдёт по уровню всё человечество. Сравнение идёт не с отдельной моделью или отраслью, а со всеми людьми вместе.\n\nОба тезиса Маска касаются долгосрочных ставок на технологии — криптовалют и искусственного интеллекта. Место и дата, где прозвучали заявления, не названы.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796623392186_nyclgf_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 42,
+   "headline": "Стивидоры просят Минтранс не вводить запрет на перевалку угля в Приморье",
+   "body": "Ассоциация морских торговых портов (АМТП) направила министру транспорта России Дмитрию Ядрову письмо с просьбой исключить специализированные угольные терминалы из-под ограничений на перевалку опасных грузов в портах Приморского края.\n\nОграничения затронут перевалку угля в портах Владивостока и Находки.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "экономика",
+   "source_name": "Telegram: Ведомости",
+   "source_url": "https://t.me/vedomosti/89892",
+   "published_at": "2026-12-07T05:48:20.069Z",
+   "published_at_msk": "07.12.2026 08:48",
+   "photo_url": "https://shum24.spru.run/media/card_1796622499131_iz83ub_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/43",
+   "telegram_message_id": 43,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Ассоциация морских торговых портов (АМТП) направила министру транспорта России Дмитрию Ядрову письмо с просьбой исключить специализированные угольные терминалы из-под ограничений на перевалку опасных грузов в портах Приморского края.\n\nОграничения затронут перевалку угля в портах Владивостока и Находки.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796622499131_iz83ub_wm.jpg",
+    "kind": "photo",
+    "origin": "Telegram: Ведомости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 41,
+   "headline": "Тамбовский аэропорт вернулся к приёму и выпуску самолётов",
+   "body": "С 7 декабря аэропорт Тамбова снова принимает и выпускает самолёты: ограничения, из-за которых приём и выпуск воздушных судов были остановлены, сняты. Воздушная гавань вернулась к штатной работе.\n\nОб отмене мер и возобновлении обслуживания воздушных судов стало известно 7 декабря. Сейчас тамбовский аэропорт вновь выполняет вылеты и прилёты в обычном порядке.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Транспорт",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/ekonomika/28390219",
+   "published_at": "2026-12-07T05:33:18.561Z",
+   "published_at_msk": "07.12.2026 08:33",
+   "photo_url": "https://shum24.spru.run/media/card_1796621597406_zdy4f7_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/42",
+   "telegram_message_id": 42,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/ekonomika/28390219",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/ogranicheniya-2136594000.html",
+     "role": "confirm"
+    }
+   ],
+   "text": "С 7 декабря аэропорт Тамбова снова принимает и выпускает самолёты: ограничения, из-за которых приём и выпуск воздушных судов были остановлены, сняты. Воздушная гавань вернулась к штатной работе.\n\nОб отмене мер и возобновлении обслуживания воздушных судов стало известно 7 декабря. Сейчас тамбовский аэропорт вновь выполняет вылеты и прилёты в обычном порядке.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796621597406_zdy4f7_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 40,
+   "headline": "Эксперт: льготную ипотеку брали семьи с семью детьми",
+   "body": "Многодетные заемщики, оформлявшие льготную ипотеку, воспитывали до семи детей. Такую оценку по рынку в целом привела Татьяна Решетникова, заместитель руководителя ипотечного департамента федеральной компании «Этажи».\n\nСемеро детей — верхняя граница, зафиксированная специалистом; сколько заемщиков приходится на семьи с пятью или шестью детьми, не раскрыто.\n\nОфициальной статистики по составу многодетных семей, взявших льготный кредит, не опубликовано, и как распределены такие заемщики по регионам, тоже неизвестно. Пока это экспертная оценка, а не итог реестра.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Недвижимость",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/nedvizhimost/28389975",
+   "published_at": "2026-12-07T05:18:12.369Z",
+   "published_at_msk": "07.12.2026 08:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796620691527_5t6klb_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/41",
+   "telegram_message_id": 41,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/nedvizhimost/28389975",
+     "role": "primary"
+    },
+    {
+     "name": "Лента.ру",
+     "url": "https://lenta.ru/news/2026/12/06/stalo-izvestno-o-posledstviyah-ataki-vsu-na-rossiyskiy-region/",
+     "role": "confirm"
+    }
+   ],
+   "text": "Многодетные заемщики, оформлявшие льготную ипотеку, воспитывали до семи детей. Такую оценку по рынку в целом привела Татьяна Решетникова, заместитель руководителя ипотечного департамента федеральной компании «Этажи».\n\nСемеро детей — верхняя граница, зафиксированная специалистом; сколько заемщиков приходится на семьи с пятью или шестью детьми, не раскрыто.\n\nОфициальной статистики по составу многодетных семей, взявших льготный кредит, не опубликовано, и как распределены такие заемщики по регионам, тоже неизвестно. Пока это экспертная оценка, а не итог реестра.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796620691527_5t6klb_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 39,
+   "headline": "Глава ЦБ Франции назвал политическую неопределенность главной проблемой страны",
+   "body": "Глава Банка Франции Эмманюэль Мулен призвал парламент принять бюджет, который сократит дефицит. Он подчеркнул, что страна не переживает финансовый кризис, и проблема республики «заключается в политической неопределенности и бюджетных трудностях».\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "экономика",
+   "source_name": "Коммерсантъ",
+   "source_url": "https://www.kommersant.ru/doc/9164843",
+   "published_at": "2026-12-07T05:03:20.951Z",
+   "published_at_msk": "07.12.2026 08:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796650926299_hazbgb.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/40",
+   "telegram_message_id": 40,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Глава Банка Франции Эмманюэль Мулен призвал парламент принять бюджет, который сократит дефицит. Он подчеркнул, что страна не переживает финансовый кризис, и проблема республики «заключается в политической неопределенности и бюджетных трудностях».",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650926299_hazbgb.jpg",
+    "kind": "photo",
+    "origin": "Коммерсантъ",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 38,
+   "headline": "В Литве собрали более €300 тыс. На снос Дома Москвы",
+   "body": "На снос Дома Москвы в Вильнюсе, сообщил портал Delfi. Для начала работ необходимо одобрение суда, который в октябре дважды отказался утвердить эту сделку. Проект строительства здания был запущен в 2004 году, но к середине 2010-х годов из-за претензий литовских властей и регулярных судебных разбирательств оно превратилось в недострой.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "политика",
+   "source_name": "Telegram: ТАСС",
+   "source_url": "https://t.me/tass_agency/409312",
+   "published_at": "2026-12-07T04:48:19.875Z",
+   "published_at_msk": "07.12.2026 07:48",
+   "photo_url": "https://shum24.spru.run/media/card_1796618899056_tqb9qz_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/39",
+   "telegram_message_id": 39,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "На снос Дома Москвы в Вильнюсе, сообщил портал Delfi. Для начала работ необходимо одобрение суда, который в октябре дважды отказался утвердить эту сделку. Проект строительства здания был запущен в 2004 году, но к середине 2010-х годов из-за претензий литовских властей и регулярных судебных разбирательств оно превратилось в недострой.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796618899056_tqb9qz_wm.jpg",
+    "kind": "photo",
+    "origin": "Telegram: ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 37,
+   "headline": "К 2027 году работу легче найдут сварщики, медики и педагоги",
+   "body": "К 2027 году меньше всего проблем с трудоустройством будет у сварщиков, токарей, строителей, медиков и педагогов. Такой прогноз дала Гукасова, директор программы ФМЦ повышения финансовой грамотности населения ИГСУ Президентской Академии.\n\nТем, кто только начинает путь в юриспруденции, маркетинге. PR или финансовом секторе, придётся труднее. Начинающим IT-специалистам тоже будет непросто: сказываются высокая конкуренция и автоматизация базовых процессов.\n\nОстаётся неясным, на какой статистике и методике построена оценка и учитывает ли она различия между регионами. Не раскрыто и то, как этот прогноз соотносится с текущей ситуацией на рынке труда.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "общество",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/obschestvo/28389955",
+   "published_at": "2026-12-07T04:33:16.476Z",
+   "published_at_msk": "07.12.2026 07:33",
+   "photo_url": "https://shum24.spru.run/media/card_1796617995608_vvobyk_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/38",
+   "telegram_message_id": 38,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/obschestvo/28389955",
+     "role": "primary"
+    }
+   ],
+   "text": "К 2027 году меньше всего проблем с трудоустройством будет у сварщиков, токарей, строителей, медиков и педагогов. Такой прогноз дала Гукасова, директор программы ФМЦ повышения финансовой грамотности населения ИГСУ Президентской Академии.\n\nТем, кто только начинает путь в юриспруденции, маркетинге. PR или финансовом секторе, придётся труднее. Начинающим IT-специалистам тоже будет непросто: сказываются высокая конкуренция и автоматизация базовых процессов.\n\nОстаётся неясным, на какой статистике и методике построена оценка и учитывает ли она различия между регионами. Не раскрыто и то, как этот прогноз соотносится с текущей ситуацией на рынке труда.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 1,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796617995608_vvobyk_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 36,
+   "headline": "Двое россиян погибли в Риме: причины смертей устанавливаются",
+   "body": "В Риме погибли двое граждан России. Точные причины устанавливаются.\n\nПервый случай произошел в районе Сан-Саба: 9 ноября в парке Parco della Resistenza dell'8 settembre нашли тело 43-летнего российского католического священника Никиты Кушнарева. Он приехал в Италию на учебу.\n\nТело обнаружили местные жители и вызвали экстренные службы. Видимых следов насилия на теле не обнаружено, ведется расследование. Второй случай — в районе Порта-Пиа. 4 декабря там скончался 65-летний гражданин России, его личность пока не установлена. По словам очевидцев, мужчина внезапно потерял сознание и упал на асфальт. Медики боролись за его жизнь, но спасти не удалось. Полиция выясняет обстоятельства смерти.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "🚨 ЧП/катастрофа",
+   "source_name": "Лента.ру",
+   "source_url": "https://lenta.ru/news/2026/12/07/dvoe-rossiyan-pogibli-pri-zagadochnyh-obstoyatelstvah-v-rime/",
+   "published_at": "2026-12-07T04:18:15.641Z",
+   "published_at_msk": "07.12.2026 07:18",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/37",
+   "telegram_message_id": 37,
+   "post_type": "card",
+   "relevance": null,
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "В Риме погибли двое граждан России. Точные причины устанавливаются.\n\nПервый случай произошел в районе Сан-Саба: 9 ноября в парке Parco della Resistenza dell'8 settembre нашли тело 43-летнего российского католического священника Никиты Кушнарева. Он приехал в Италию на учебу.\n\nТело обнаружили местные жители и вызвали экстренные службы. Видимых следов насилия на теле не обнаружено, ведется расследование. Второй случай — в районе Порта-Пиа. 4 декабря там скончался 65-летний гражданин России, его личность пока не установлена. По словам очевидцев, мужчина внезапно потерял сознание и упал на асфальт. Медики боролись за его жизнь, но спасти не удалось. Полиция выясняет обстоятельства смерти.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "Лента.ру",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 35,
+   "headline": "Росавиация ограничила полёты в аэропортах Уфы и Бугульмы",
+   "body": "В понедельник Росавиация временно приостановила приём и отправку воздушных судов в аэропортах Уфы и Бугульмы. Ограничения введены для обоих аэропортов, о чём агентство уведомило через мессенджер Max.\n\nПричины такого решения и сроки, на которые введён режим, пока остаются неизвестными.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Транспорт",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/ekonomika/28389939",
+   "published_at": "2026-12-07T04:03:57.764Z",
+   "published_at_msk": "07.12.2026 07:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796616211138_m3lncj_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/36",
+   "telegram_message_id": 36,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/ekonomika/28389939",
+     "role": "primary"
+    },
+    {
+     "name": "Интерфакс",
+     "url": "https://www.interfax.ru/russia/1133728",
+     "role": "confirm"
+    }
+   ],
+   "text": "В понедельник Росавиация временно приостановила приём и отправку воздушных судов в аэропортах Уфы и Бугульмы. Ограничения введены для обоих аэропортов, о чём агентство уведомило через мессенджер Max.\n\nПричины такого решения и сроки, на которые введён режим, пока остаются неизвестными.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796616211138_m3lncj_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 34,
+   "headline": "Мазус: полное выведение ВИЧ из организма возможно после 2035 года",
+   "body": "Главный внештатный специалист Минздрава Мазус заявил, что полностью выводить ВИЧ из организма медицина сможет после 2035 года. Оценка касается перспектив лечения инфекции, и речь идёт именно о полном удалении вируса, а не о сдерживании болезни.\n\nДо этого рубежа больше десяти лет, поэтому названный срок обозначает направление развития терапии, а не дату запуска. Пока это прогноз специалиста, а не анонс методики, готовой к применению в клиниках.\n\nОткрытым остаётся, на каких технологиях и препаратах будет основано полное выведение вируса и насколько широко метод смогут применять. Неясно и то, как быстро после 2035 года такие подходы дойдут до пациентов.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Здоровье",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/obschestvo/28389913",
+   "published_at": "2026-12-07T03:48:10.510Z",
+   "published_at_msk": "07.12.2026 06:48",
+   "photo_url": "https://shum24.spru.run/media/card_1796615289447_75zh7w_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/35",
+   "telegram_message_id": 35,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/obschestvo/28389913",
+     "role": "primary"
+    },
+    {
+     "name": "Лента.ру",
+     "url": "https://lenta.ru/news/2026/12/07/vrach-otsenil-vozmozhnost-polnostyu-vyvodit-vich-iz-organizma/",
+     "role": "confirm"
+    }
+   ],
+   "text": "Главный внештатный специалист Минздрава Мазус заявил, что полностью выводить ВИЧ из организма медицина сможет после 2035 года. Оценка касается перспектив лечения инфекции, и речь идёт именно о полном удалении вируса, а не о сдерживании болезни.\n\nДо этого рубежа больше десяти лет, поэтому названный срок обозначает направление развития терапии, а не дату запуска. Пока это прогноз специалиста, а не анонс методики, готовой к применению в клиниках.\n\nОткрытым остаётся, на каких технологиях и препаратах будет основано полное выведение вируса и насколько широко метод смогут применять. Неясно и то, как быстро после 2035 года такие подходы дойдут до пациентов.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796615289447_75zh7w_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 33,
+   "headline": "Уолц с 1 января возглавит пресс-службу Белого дома",
+   "body": "Майк Уолц сейчас представляет США в ООН, а с 1 января перейдёт на должность пресс-секретаря Белого дома.\n\nОтдельно будущий пресс-секретарь усомнился в планах по возвращению Крыма Украине.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "politics",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/smi-2136586180.html",
+   "published_at": "2026-12-07T03:33:11.049Z",
+   "published_at_msk": "07.12.2026 06:33",
+   "photo_url": "https://shum24.spru.run/media/card_1796614390219_x5gi54_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/34",
+   "telegram_message_id": 34,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 3,
+   "sources": [
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/smi-2136586180.html",
+     "role": "primary"
+    },
+    {
+     "name": "Коммерсантъ",
+     "url": "https://www.kommersant.ru/doc/9164805",
+     "role": "confirm"
+    },
+    {
+     "name": "Лента.ру",
+     "url": "https://lenta.ru/news/2026/12/06/buduschiy-press-sekretar-belogo-doma-usomnilsya-v-planah-po-vozvrascheniyu-kryma-ukraine/",
+     "role": "confirm"
+    }
+   ],
+   "text": "Майк Уолц сейчас представляет США в ООН, а с 1 января перейдёт на должность пресс-секретаря Белого дома.\n\nОтдельно будущий пресс-секретарь усомнился в планах по возвращению Крыма Украине.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796614390219_x5gi54_wm.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 32,
+   "headline": "В Хабаровске после ДТП с погибшей девочкой возбудили дело",
+   "body": "В Хабаровске возбудили уголовное дело в отношении 31-летней женщины, которая была за рулём без прав и в состоянии алкогольного опьянения.\n\nВ результате ДТП погибла 15-летняя девочка, находившаяся на переднем пассажирском сиденье и не пристёгнутая ремнём безопасности. Следователь намерен ходатайствовать перед судом об избрании подозреваемой меры пресечения в виде заключения под стражу.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Происшествия",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/delo-2136589871.html",
+   "published_at": "2026-12-07T03:18:19.387Z",
+   "published_at_msk": "07.12.2026 06:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796650926082_bw777f.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/33",
+   "telegram_message_id": 33,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "В Хабаровске возбудили уголовное дело в отношении 31-летней женщины, которая была за рулём без прав и в состоянии алкогольного опьянения.\n\nВ результате ДТП погибла 15-летняя девочка, находившаяся на переднем пассажирском сиденье и не пристёгнутая ремнём безопасности. Следователь намерен ходатайствовать перед судом об избрании подозреваемой меры пресечения в виде заключения под стражу.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650926082_bw777f.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 31,
+   "headline": "Водителя будут судить по делу о гибели в ДТП главреда сибирской редакции «Коммерсанта»",
+   "body": "Утверждено обвинительное заключение по уголовному делу о гибели главного редактора сибирской редакции издания «Коммерсантъ» Михаила Кичанова в результате ДТП, произошедшего 24 сентября, сообщает прокуратура региона.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "судебные",
+   "source_name": "Интерфакс",
+   "source_url": "https://www.interfax.ru/russia/1133735",
+   "published_at": "2026-12-07T03:03:19.125Z",
+   "published_at_msk": "07.12.2026 06:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796650925741_6jjq3j.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/32",
+   "telegram_message_id": 32,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Утверждено обвинительное заключение по уголовному делу о гибели главного редактора сибирской редакции издания «Коммерсантъ» Михаила Кичанова в результате ДТП, произошедшего 24 сентября, сообщает прокуратура региона.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650925741_6jjq3j.jpg",
+    "kind": "photo",
+    "origin": "Интерфакс",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 30,
+   "headline": "Самосвалы с мусором перекрыли трассу к аэропорту Бейрута",
+   "body": "В Ливане сторонники движения «Хезболлах» заблокировали автостраду, ведущую к международному аэропорту Бейрута. Проезд перекрыли не менее 20 самосвалов, гружёных строительным мусором и песком. Движение по этой дороге остановлено.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "world",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/mezhdunarodnaya-panorama/28389901",
+   "published_at": "2026-12-07T02:48:43.376Z",
+   "published_at_msk": "07.12.2026 05:48",
+   "photo_url": "https://shum24.spru.run/media/card_1796611698251_fcd4y4_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/31",
+   "telegram_message_id": 31,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/mezhdunarodnaya-panorama/28389901",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/beyrut-2136586588.html",
+     "role": "confirm"
+    }
+   ],
+   "text": "В Ливане сторонники движения «Хезболлах» заблокировали автостраду, ведущую к международному аэропорту Бейрута. Проезд перекрыли не менее 20 самосвалов, гружёных строительным мусором и песком. Движение по этой дороге остановлено.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796611698251_fcd4y4_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 29,
+   "headline": "«Север» за сутки сбил 166 БПЛА и 14 наземных роботов ВСУ",
+   "body": "за сутки в зоне спецоперации поражён 131 пункт управления беспилотной авиацией украинской армии. Группировка «Север» уничтожила 166 БПЛА ВСУ и 14 наземных робототехнических комплексов противника.\n\nВ Сумской области бойцы РХБЗ «Севера» уничтожили опорный пункт ВСУ, расчёты ТОС-1А «Солнцепёк» сожгли там опорные пункты противника. Иные детали этих ударов не названы.\n\nНа южном направлении, по словам начальника пресс-центра группировки Вадима Астафьева, поражены 39 пунктов управления БПЛА, 55 наземных роботов, четыре склада с материальными средствами и 42 антенны связи.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Армия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/armiya-i-opk/28390011",
+   "published_at": "2026-12-07T02:33:18.130Z",
+   "published_at_msk": "07.12.2026 05:33",
+   "photo_url": "https://shum24.spru.run/media/card_1796610796965_em7718_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/30",
+   "telegram_message_id": 30,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 5,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/armiya-i-opk/28390011",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/spetsoperatsiya-2136588062.html",
+     "role": "confirm"
+    },
+    {
+     "name": "Интерфакс",
+     "url": "https://www.interfax.ru/russia/1133733",
+     "role": "confirm"
+    }
+   ],
+   "text": "за сутки в зоне спецоперации поражён 131 пункт управления беспилотной авиацией украинской армии. Группировка «Север» уничтожила 166 БПЛА ВСУ и 14 наземных робототехнических комплексов противника.\n\nВ Сумской области бойцы РХБЗ «Севера» уничтожили опорный пункт ВСУ, расчёты ТОС-1А «Солнцепёк» сожгли там опорные пункты противника. Иные детали этих ударов не названы.\n\nНа южном направлении, по словам начальника пресс-центра группировки Вадима Астафьева, поражены 39 пунктов управления БПЛА, 55 наземных роботов, четыре склада с материальными средствами и 42 антенны связи.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796610796965_em7718_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 28,
+   "headline": "В Госдуме ответили, дойдут ли декабрьские зарплаты до Нового года",
+   "body": "Разъяснение касается перечислений за последний месяц года — декабрь. Ответ на вопрос об их сроках дали в Госдуме, однако кто именно из депутатов выступил, не названо. Содержание самого ответа в публикации не раскрыто.\n\nНи даты выплат, ни перечень категорий работников, которых касается разъяснение, не приводятся. Не указаны и организации, где сроки перечислений за декабрь могут сдвинуться.\n\nСообщение опубликовано 7 декабря. Иных деталей — о суммах, регионах или ведомствах, отвечающих за перечисления, — в нём нет.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Экономика",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/zarplaty-2136585249.html",
+   "published_at": "2026-12-07T02:18:23.415Z",
+   "published_at_msk": "07.12.2026 05:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796609902045_9mxgb2_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/28",
+   "telegram_message_id": 28,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 3,
+   "sources": [
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/zarplaty-2136585249.html",
+     "role": "primary"
+    },
+    {
+     "name": "Лента.ру",
+     "url": "https://lenta.ru/news/2026/12/07/v-gosdume-sdelali-zayavlenie-o-vyplate-dekabrskih-zarplat-do-novogo-goda/",
+     "role": "confirm"
+    }
+   ],
+   "text": "Разъяснение касается перечислений за последний месяц года — декабрь. Ответ на вопрос об их сроках дали в Госдуме, однако кто именно из депутатов выступил, не названо. Содержание самого ответа в публикации не раскрыто.\n\nНи даты выплат, ни перечень категорий работников, которых касается разъяснение, не приводятся. Не указаны и организации, где сроки перечислений за декабрь могут сдвинуться.\n\nСообщение опубликовано 7 декабря. Иных деталей — о суммах, регионах или ведомствах, отвечающих за перечисления, — в нём нет.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796609902045_9mxgb2_wm.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 27,
+   "headline": "Росавиация ввела ограничения в аэропорту Оренбурга в понедельник",
+   "body": "Уведомление о временных ограничениях Росавиация разослала через мессенджер Max в понедельник. Под режим попали приём и выпуск воздушных судов в оренбургском аэропорту.\n\nПричину введения ограничений в сообщении не назвали. Не указано и то, сколько рейсов затронуто и как долго продлится режим.\n\nЧисло задержанных и отменённых вылетов, а также количество пассажиров, которых коснулись ограничения, не сообщается. О снятии режима Росавиация к этому моменту не информировала.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Транспорт",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/ekonomika/28389995",
+   "published_at": "2026-12-07T02:03:10.952Z",
+   "published_at_msk": "07.12.2026 05:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796608990138_2glzih_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/27",
+   "telegram_message_id": 27,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/ekonomika/28389995",
+     "role": "primary"
+    },
+    {
+     "name": "Интерфакс",
+     "url": "https://www.interfax.ru/russia/1133732",
+     "role": "confirm"
+    }
+   ],
+   "text": "Уведомление о временных ограничениях Росавиация разослала через мессенджер Max в понедельник. Под режим попали приём и выпуск воздушных судов в оренбургском аэропорту.\n\nПричину введения ограничений в сообщении не назвали. Не указано и то, сколько рейсов затронуто и как долго продлится режим.\n\nЧисло задержанных и отменённых вылетов, а также количество пассажиров, которых коснулись ограничения, не сообщается. О снятии режима Росавиация к этому моменту не информировала.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796608990138_2glzih_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 26,
+   "headline": "Выручка 100 крупнейших оружейников выросла до $766 млрд",
+   "body": "Стокгольмский институт SIPRI представил доклад о выручке ста крупнейших производителей вооружений за 2025 год. Совокупный показатель прибавил 7,7% и достиг рекордных $766 млрд. Главный вклад в рост внесли европейские компании, наращивавшие выпуск на фоне конфликта на Украине.\n\nВоенная выручка двух крупнейших российских оборонных компаний достигла $45,5 млрд. «Ростех» при этом поднялся на третье место среди крупнейших мировых производителей вооружений.\n\nНеясно и то, удержится ли рост европейских подрядчиков после рекордного года.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Экономика",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/mezhdunarodnaya-panorama/28389909",
+   "published_at": "2026-12-07T01:48:26.118Z",
+   "published_at_msk": "07.12.2026 04:48",
+   "photo_url": "https://shum24.spru.run/media/card_1796608104805_3z8zy2_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/26",
+   "telegram_message_id": 26,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 4,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/mezhdunarodnaya-panorama/28389909",
+     "role": "primary"
+    },
+    {
+     "name": "Интерфакс",
+     "url": "https://www.interfax.ru/world/1133731",
+     "role": "confirm"
+    },
+    {
+     "name": "Коммерсантъ",
+     "url": "https://www.kommersant.ru/doc/9164790",
+     "role": "confirm"
+    }
+   ],
+   "text": "Стокгольмский институт SIPRI представил доклад о выручке ста крупнейших производителей вооружений за 2025 год. Совокупный показатель прибавил 7,7% и достиг рекордных $766 млрд. Главный вклад в рост внесли европейские компании, наращивавшие выпуск на фоне конфликта на Украине.\n\nВоенная выручка двух крупнейших российских оборонных компаний достигла $45,5 млрд. «Ростех» при этом поднялся на третье место среди крупнейших мировых производителей вооружений.\n\nНеясно и то, удержится ли рост европейских подрядчиков после рекордного года.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796608104805_3z8zy2_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 25,
+   "headline": "Зеленский попросил Британию распространить ядерный зонтик на Украину",
+   "body": "Владимир Зеленский заявил, что Украина хочет получить от Британии гарантии ядерной защиты. Об этом он сказал в интервью The Daily Telegraph.\n\nПо его словам. Киев не доверяет договорённостям, закреплённым только на бумаге. Речь идёт о запросе на действующие обязательства союзников, а не о декларациях.\n\nКак на это ответит Лондон и станет ли инициатива официальным предложением, пока неизвестно.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Политика",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/zelenskiy-2136583888.html",
+   "published_at": "2026-12-07T01:33:12.806Z",
+   "published_at_msk": "07.12.2026 04:33",
+   "photo_url": "https://shum24.spru.run/media/card_1796607192007_7kv7al_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/24",
+   "telegram_message_id": 24,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 3,
+   "sources": [
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/zelenskiy-2136583888.html",
+     "role": "primary"
+    },
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/mezhdunarodnaya-panorama/28389889",
+     "role": "confirm"
+    }
+   ],
+   "text": "Владимир Зеленский заявил, что Украина хочет получить от Британии гарантии ядерной защиты. Об этом он сказал в интервью The Daily Telegraph.\n\nПо его словам. Киев не доверяет договорённостям, закреплённым только на бумаге. Речь идёт о запросе на действующие обязательства союзников, а не о декларациях.\n\nКак на это ответит Лондон и станет ли инициатива официальным предложением, пока неизвестно.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796607192007_7kv7al_wm.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 24,
+   "headline": "Борт Минюста США, севший во Внуково, ранее вывозил Мадуро",
+   "body": "Самолёт Boeing 757 министерства юстиции США с бортовым номером N874TW приземлился во Внуково 6 декабря. Официальный Вашингтон о визите не объявлял, и цель полёта осталась нераскрытой.\n\nЭтот же борт, по сведениям аргентинского телеканала Todo Noticias, в январе использовался для вывоза из Венесуэлы Николаса Мадуро и его супруги Силии Флорес.\n\nОткрытым остаётся, зачем борт прилетал в Москву теперь и кто был на его борту: ни пассажиры рейса, ни связанные с ним договорённости публично не названы.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "world",
+   "source_name": "Известия",
+   "source_url": "https://iz.ru/2214570/2026-12-07/priletavshii-v-moskvu-pravitelstvennyi-bort-ssha-ranee-vyvozil-maduro",
+   "published_at": "2026-12-07T01:18:29.257Z",
+   "published_at_msk": "07.12.2026 04:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796606289506_h1j4lu_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/23",
+   "telegram_message_id": 23,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 5,
+   "sources": [
+    {
+     "name": "Известия",
+     "url": "https://iz.ru/2214570/2026-12-07/priletavshii-v-moskvu-pravitelstvennyi-bort-ssha-ranee-vyvozil-maduro",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/samolet-2136585406.html",
+     "role": "confirm"
+    },
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/mezhdunarodnaya-panorama/28389929",
+     "role": "confirm"
+    }
+   ],
+   "text": "Самолёт Boeing 757 министерства юстиции США с бортовым номером N874TW приземлился во Внуково 6 декабря. Официальный Вашингтон о визите не объявлял, и цель полёта осталась нераскрытой.\n\nЭтот же борт, по сведениям аргентинского телеканала Todo Noticias, в январе использовался для вывоза из Венесуэлы Николаса Мадуро и его супруги Силии Флорес.\n\nОткрытым остаётся, зачем борт прилетал в Москву теперь и кто был на его борту: ни пассажиры рейса, ни связанные с ним договорённости публично не названы.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796606289506_h1j4lu_wm.jpg",
+    "kind": "photo",
+    "origin": "Известия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 23,
+   "headline": "Ограничения на полеты ввели в аэропортах Уфы, Самары и Ульяновска",
+   "body": "Ограничения на полеты затронули аэропорт Уфы. Одновременно они действуют в воздушных гаванях Самары и Ульяновска, передает ТАСС.\n\nГлавная цель таких мер — безопасность полетов, пояснили в ТАСС.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Общество",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/ogranicheniya-2136584483.html",
+   "published_at": "2026-12-07T01:03:19.430Z",
+   "published_at_msk": "07.12.2026 04:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796605398622_bzs9ii_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/22",
+   "telegram_message_id": 22,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 3,
+   "sources": [
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/ogranicheniya-2136584483.html",
+     "role": "primary"
+    },
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/obschestvo/28389817",
+     "role": "confirm"
+    }
+   ],
+   "text": "Ограничения на полеты затронули аэропорт Уфы. Одновременно они действуют в воздушных гаванях Самары и Ульяновска, передает ТАСС.\n\nГлавная цель таких мер — безопасность полетов, пояснили в ТАСС.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796605398622_bzs9ii_wm.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 22,
+   "headline": "Не менее 36 человек пострадали из-за торнадо в Арканзасе, разрушены более 200 домов",
+   "body": "По меньшей мере 36 человек получили травмы в результате торнадо, обрушившегося в воскресенье на город Сайлом-Спрингс в американском штате Арканзас, сообщает CNN со ссылкой на местные власти.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "политика",
+   "source_name": "Интерфакс",
+   "source_url": "https://www.interfax.ru/world/1133729",
+   "published_at": "2026-12-07T00:51:05.734Z",
+   "published_at_msk": "07.12.2026 03:51",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796604515710_a23d19777c.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/21",
+   "telegram_message_id": 21,
+   "post_type": "photo",
+   "relevance": null,
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "По меньшей мере 36 человек получили травмы в результате торнадо, обрушившегося в воскресенье на город Сайлом-Спрингс в американском штате Арканзас, сообщает CNN со ссылкой на местные власти.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796604515710_a23d19777c.jpg",
+    "kind": "photo",
+    "origin": "Интерфакс",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 21,
+   "headline": "Ил-76 ВСУ совершил перелет в Стамбул из закрытого аэродрома во Львове",
+   "body": "транспортный самолет Ил-76 ВСУ совершил рейс из закрытого аэропорта Львова в Стамбул. Борт вернулся обратно спустя несколько часов. «Самолет Ил-76, принадлежащий ВСУ, вылетел из Львова, несмотря на то, что воздушное пространство Украины закрыто, равно как и закрыт львовский аэродром: он долетел до Стамбула, а затем через несколько часов вернулся обратно», — приводит его слова ТАСС.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "авиация",
+   "source_name": "Известия",
+   "source_url": "https://iz.ru/2214554/il-76-vsu-sovershil-perelet-v-stambul-iz-zakrytogo-aerodroma-vo-lvove-izi",
+   "published_at": "2026-12-07T00:33:28.264Z",
+   "published_at_msk": "07.12.2026 03:33",
+   "photo_url": "https://shum24.spru.run/media/mirror_1796603596854_8b027a4f1e.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/20",
+   "telegram_message_id": 20,
+   "post_type": "photo",
+   "relevance": null,
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "транспортный самолет Ил-76 ВСУ совершил рейс из закрытого аэропорта Львова в Стамбул. Борт вернулся обратно спустя несколько часов. «Самолет Ил-76, принадлежащий ВСУ, вылетел из Львова, несмотря на то, что воздушное пространство Украины закрыто, равно как и закрыт львовский аэродром: он долетел до Стамбула, а затем через несколько часов вернулся обратно», — приводит его слова ТАСС.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/mirror_1796603596854_8b027a4f1e.jpg",
+    "kind": "photo",
+    "origin": "Известия",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 20,
+   "headline": "Врач рекомендовала порцию сельди под шубой — 100–120 граммов",
+   "body": "Взрослому человеку рекомендуется съедать за праздничным столом с учётом других блюд не более 120 граммов сельди под шубой, рассказала врач-терапевт.\n\nПорция в 100–120 граммов считается небольшой салатной порцией и не является строгой медицинской нормой. Итоговая польза блюда зависит от количества майонеза и соли.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Общество",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/seld-2136584654.html",
+   "published_at": "2026-12-07T00:18:17.557Z",
+   "published_at_msk": "07.12.2026 03:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796650925496_khzgai.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/19",
+   "telegram_message_id": 19,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Взрослому человеку рекомендуется съедать за праздничным столом с учётом других блюд не более 120 граммов сельди под шубой, рассказала врач-терапевт.\n\nПорция в 100–120 граммов считается небольшой салатной порцией и не является строгой медицинской нормой. Итоговая польза блюда зависит от количества майонеза и соли.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650925496_khzgai.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 19,
+   "headline": "За нарушения по реализации СОРМ операторов штрафуют в большинстве случаев",
+   "body": "Операторов связи начали штрафовать по новым правилам за нарушения в установке и эксплуатации СОРМ (система технических средств для проведения оперативно-розыскных мероприятий), убедился «Ъ».\n\nС августа 2025 года, когда в силу вступили поправки к КоАП, ужесточающие ответственность операторов связи и владельцев технических сетей связи, «Ъ» обнаружил более 100 административных дел, возбужденных против компаний по ст.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "политика",
+   "source_name": "Коммерсантъ",
+   "source_url": "https://www.kommersant.ru/doc/9164804",
+   "published_at": "2026-12-07T00:06:42.361Z",
+   "published_at_msk": "07.12.2026 03:06",
+   "photo_url": "https://shum24.spru.run/media/card_1796650925125_wpbi57.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/18",
+   "telegram_message_id": 18,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Операторов связи начали штрафовать по новым правилам за нарушения в установке и эксплуатации СОРМ (система технических средств для проведения оперативно-розыскных мероприятий), убедился «Ъ».\n\nС августа 2025 года, когда в силу вступили поправки к КоАП, ужесточающие ответственность операторов связи и владельцев технических сетей связи, «Ъ» обнаружил более 100 административных дел, возбужденных против компаний по ст.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650925125_wpbi57.jpg",
+    "kind": "photo",
+    "origin": "Коммерсантъ",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 18,
+   "headline": "АИИК предложила правительству новые стимулы для инфраструктурных проектов",
+   "body": "Ассоциация инфраструктурных инвесторов и кредиторов предложила правительству набор мер по стимулированию инвестиционной активности в проектах по созданию инфраструктуры.\n\nСреди инициатив — послабления для инвесторов по налогам на прибыль и имущество, расширение механизмов финансирования проектов за счет рыночных инструментов и средств Фонда национального благосостояния.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "политика",
+   "source_name": "Коммерсантъ",
+   "source_url": "https://www.kommersant.ru/doc/9164785",
+   "published_at": "2026-12-06T23:54:09.338Z",
+   "published_at_msk": "07.12.2026 02:54",
+   "photo_url": "https://shum24.spru.run/media/card_1796650920880_bwp2fv.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/17",
+   "telegram_message_id": 17,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Ассоциация инфраструктурных инвесторов и кредиторов предложила правительству набор мер по стимулированию инвестиционной активности в проектах по созданию инфраструктуры.\n\nСреди инициатив — послабления для инвесторов по налогам на прибыль и имущество, расширение механизмов финансирования проектов за счет рыночных инструментов и средств Фонда национального благосостояния.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650920880_bwp2fv.jpg",
+    "kind": "photo",
+    "origin": "Коммерсантъ",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 17,
+   "headline": "В Марокко перевернулся автобус: 10 погибших и 45",
+   "body": "Уточняется, что ДТП произошло на автомобильной трассе между городами Гельмим и Тизнит. Получивших травмы доставили в больницу Тизнита, говорится в публикации.\n\nПрокуратура при суде первой инстанции Сиди-Ифни подтвердила наличие погибших и причинение материального ущерба в результате происшествия. В рамках начатого расследования предстоит установить причины опрокидывания транспортного средства и определить ответственность причастных к аварии лиц. Прокуратура также намерена содействовать организации погребения погибших. На данный момент официальных сведений о причинах ДТП не поступало.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "🚨",
+   "source_name": "Известия",
+   "source_url": "https://iz.ru/2214542/2026-12-06/pri-oprokidyvanii-avtobusa-v-marokko-10-chelovek-pogibli-i-45-postradali",
+   "published_at": "2026-12-06T23:33:08.403Z",
+   "published_at_msk": "07.12.2026 02:33",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/16",
+   "telegram_message_id": 16,
+   "post_type": "card",
+   "relevance": null,
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Уточняется, что ДТП произошло на автомобильной трассе между городами Гельмим и Тизнит. Получивших травмы доставили в больницу Тизнита, говорится в публикации.\n\nПрокуратура при суде первой инстанции Сиди-Ифни подтвердила наличие погибших и причинение материального ущерба в результате происшествия. В рамках начатого расследования предстоит установить причины опрокидывания транспортного средства и определить ответственность причастных к аварии лиц. Прокуратура также намерена содействовать организации погребения погибших. На данный момент официальных сведений о причинах ДТП не поступало.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "Известия",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 16,
+   "headline": "По данным издания, страны Европы и США готовы обсуждать прекращение огня.",
+   "body": "страны Европы и США готовы обсуждать прекращение огня.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "происшествия",
+   "source_name": "ТАСС Происшествия",
+   "source_url": "https://tass.ru/mezhdunarodnaya-panorama/28389861",
+   "published_at": "2026-12-06T23:03:15.587Z",
+   "published_at_msk": "07.12.2026 02:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796598194645_e1h9s3_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/15",
+   "telegram_message_id": 15,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС Происшествия",
+     "url": "https://tass.ru/mezhdunarodnaya-panorama/28389861",
+     "role": "primary"
+    }
+   ],
+   "text": "страны Европы и США готовы обсуждать прекращение огня.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 1,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796598194645_e1h9s3_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС Происшествия",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 15,
+   "headline": "В Петербурге задержан 15-летний за поджоги двух АЗС",
+   "body": "В Санкт-Петербурге задержан подросток 15 лет, подозреваемый в поджоге двух автозаправочных станций. О задержании проинформировало следственное управление СКР по городу.\n\nЧисло эпизодов источники описывают по-разному: в одном сообщении говорится о двух АЗС, в другом — о поджогах заправок без уточнения количества. Больше оснований у версии о двух станциях, поскольку она опирается на официальную ссылку на СКР.\n\nМотивы поступка и сумма ущерба тоже пока не названы.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Происшествия",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/proisshestviya/28389885",
+   "published_at": "2026-12-06T22:55:09.916Z",
+   "published_at_msk": "07.12.2026 01:55",
+   "photo_url": "https://shum24.spru.run/media/card_1796597703366_2knnre_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/14",
+   "telegram_message_id": 14,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/proisshestviya/28389885",
+     "role": "primary"
+    },
+    {
+     "name": "Коммерсантъ",
+     "url": "https://www.kommersant.ru/doc/9164829",
+     "role": "confirm"
+    }
+   ],
+   "text": "В Санкт-Петербурге задержан подросток 15 лет, подозреваемый в поджоге двух автозаправочных станций. О задержании проинформировало следственное управление СКР по городу.\n\nЧисло эпизодов источники описывают по-разному: в одном сообщении говорится о двух АЗС, в другом — о поджогах заправок без уточнения количества. Больше оснований у версии о двух станциях, поскольку она опирается на официальную ссылку на СКР.\n\nМотивы поступка и сумма ущерба тоже пока не названы.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796597703366_2knnre_wm.jpg",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 14,
+   "headline": "Концерты комика Амаряна отменяют в разных городах",
+   "body": "Концерты известного комика Амаряна были отменены в нескольких городах, включая Тамбов.\n\nПричины отмены выступлений разнятся: в Душанбе это произошло из-за непристойной шутки.\n\nВ других городах конкретные причины пока не уточняются. Пока остаётся неизвестным, будут ли перенесены концерты на другие даты или же они отменены окончательно.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Культура",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261206/amarjan-2136573617.html",
+   "published_at": "2026-12-06T22:44:56.524Z",
+   "published_at_msk": "07.12.2026 01:44",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/13",
+   "telegram_message_id": 13,
+   "post_type": "photo",
+   "relevance": null,
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261206/amarjan-2136573617.html",
+     "role": "primary"
+    }
+   ],
+   "text": "Концерты известного комика Амаряна были отменены в нескольких городах, включая Тамбов.\n\nПричины отмены выступлений разнятся: в Душанбе это произошло из-за непристойной шутки.\n\nВ других городах конкретные причины пока не уточняются. Пока остаётся неизвестным, будут ли перенесены концерты на другие даты или же они отменены окончательно.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 1,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 13,
+   "headline": "Глава OTP Group Чаньи назвал ошибкой уход западных банков из России",
+   "body": "Руководитель венгерской банковской группы OTP Петер Чаньи считает, что западные кредитные организации зря свернули деятельность в России. Сама группа поступила иначе: её дочерняя структура на российском рынке продолжает работать.\n\nЗаголовки источников расходятся. РИА Новости говорит об уходе западных банков. Вторая формулировка выглядит точнее, поскольку опирается на уточнение о действующей в России дочерней компании.\n\nОткрытым остаётся и вопрос, отражает ли она согласованную позицию всей группы или личное мнение её руководителя.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "экономика",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261207/banki-2136580437.html",
+   "published_at": "2026-12-06T22:44:52.837Z",
+   "published_at_msk": "07.12.2026 01:44",
+   "photo_url": "http://shum24.spru.run/media/card_1796597092139_5cfu3d.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/12",
+   "telegram_message_id": 12,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 2,
+   "sources": [
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261207/banki-2136580437.html",
+     "role": "primary"
+    },
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/ekonomika/28389859",
+     "role": "confirm"
+    }
+   ],
+   "text": "Руководитель венгерской банковской группы OTP Петер Чаньи считает, что западные кредитные организации зря свернули деятельность в России. Сама группа поступила иначе: её дочерняя структура на российском рынке продолжает работать.\n\nЗаголовки источников расходятся. РИА Новости говорит об уходе западных банков. Вторая формулировка выглядит точнее, поскольку опирается на уточнение о действующей в России дочерней компании.\n\nОткрытым остаётся и вопрос, отражает ли она согласованную позицию всей группы или личное мнение её руководителя.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 2,
+   "media": {
+    "url": "http://shum24.spru.run/media/card_1796597092139_5cfu3d.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 11,
+   "headline": "Трагедия в Эквадоре: оползень унёс жизни пятерых детей",
+   "body": "В Эквадоре произошёл сход оползня, в результате которого погибли пятеро детей из одной семьи. Спасатели оперативно прибыли на место происшествия и эвакуировали остальных членов семьи.\n\nДетали происшествия и причины схода оползня пока не уточняются. Неизвестны также точные обстоятельства, при которых произошла трагедия.\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "Происшествия",
+   "source_name": "ТАСС",
+   "source_url": "https://tass.ru/proisshestviya/28389857",
+   "published_at": "2026-12-06T22:10:50.148Z",
+   "published_at_msk": "07.12.2026 01:10",
+   "photo_url": null,
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/10",
+   "telegram_message_id": 10,
+   "post_type": "photo",
+   "relevance": null,
+   "editorial_mode": "editorial",
+   "editorial_confirmations": 3,
+   "sources": [
+    {
+     "name": "ТАСС",
+     "url": "https://tass.ru/proisshestviya/28389857",
+     "role": "primary"
+    },
+    {
+     "name": "РИА Новости",
+     "url": "https://ria.ru/20261206/ekvador-2136579198.html",
+     "role": "confirm"
+    },
+    {
+     "name": "Лента.ру",
+     "url": "https://lenta.ru/news/2026/12/07/pyatero-detey-pogibli-iz-za-shoda-opolznya/",
+     "role": "confirm"
+    }
+   ],
+   "text": "В Эквадоре произошёл сход оползня, в результате которого погибли пятеро детей из одной семьи. Спасатели оперативно прибыли на место происшествия и эвакуировали остальных членов семьи.\n\nДетали происшествия и причины схода оползня пока не уточняются. Неизвестны также точные обстоятельства, при которых произошла трагедия.",
+   "type": "own_editorial",
+   "type_ru": "собственный редакционный материал",
+   "independent_sources": 3,
+   "media": {
+    "url": "",
+    "kind": "photo",
+    "origin": "ТАСС",
+    "relevance": "",
+    "license_basis": "не указано"
+   }
+  },
+  {
+   "id": 9,
+   "headline": "Самолет Минюста США N874TW прилетел в Москву из Риги",
+   "body": "Официально о визите не объявлялось, кто находится на борту — неизвестно.\n\nАгентство Reuters связало этот борт с вывозом захваченного президента Венесуэлы Николаса Мадуро и его супруги Силии Флорес в январе 2026 года. Ранее директор ЦРУ Джон Рэтклифф назвал цель визита в Москву. По его словам, поездка в Россию в августе, как и визит на Кубу в мае, была связана с поручением президента США Дональда Трампа передать определенные сообщения.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "🌍 международные",
+   "source_name": "Лента.ру",
+   "source_url": "https://lenta.ru/news/2026/12/06/priletevshiy-v-moskvu-amerikanskiy-samolet-svyazali-s-zahvatom-maduro/",
+   "published_at": "2026-12-06T22:02:09.306Z",
+   "published_at_msk": "07.12.2026 01:02",
+   "photo_url": "https://shum24.spru.run/media/card_1796594527602_0g8c73_wm.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/8",
+   "telegram_message_id": 8,
+   "post_type": "card",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Официально о визите не объявлялось, кто находится на борту — неизвестно.\n\nАгентство Reuters связало этот борт с вывозом захваченного президента Венесуэлы Николаса Мадуро и его супруги Силии Флорес в январе 2026 года. Ранее директор ЦРУ Джон Рэтклифф назвал цель визита в Москву. По его словам, поездка в Россию в августе, как и визит на Кубу в мае, была связана с поручением президента США Дональда Трампа передать определенные сообщения.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796594527602_0g8c73_wm.jpg",
+    "kind": "photo",
+    "origin": "Лента.ру",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 8,
+   "headline": "Землетрясение магнитудой 5,0 у берегов Камчатки",
+   "body": "Землетрясение магнитудой 5,0 зафиксировано в 104 километрах к юго-востоку от Петропавловска-Камчатского. Очаг землетрясения залегал на глубине 65,6 километра.\n\nУгроза цунами не объявлялась. Землетрясение произошло в 07:50 понедельника. Пользователи соцсетей из Петропавловска-Камчатского пишут, что ощутили короткий толчок на два-три балла.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "ЧП/катастрофа",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261206/kamchatka-2136577460.html",
+   "published_at": "2026-12-06T21:03:35.034Z",
+   "published_at_msk": "07.12.2026 00:03",
+   "photo_url": "https://shum24.spru.run/media/card_1796650920648_85szcj.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/7",
+   "telegram_message_id": 7,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Землетрясение магнитудой 5,0 зафиксировано в 104 километрах к юго-востоку от Петропавловска-Камчатского. Очаг землетрясения залегал на глубине 65,6 километра.\n\nУгроза цунами не объявлялась. Землетрясение произошло в 07:50 понедельника. Пользователи соцсетей из Петропавловска-Камчатского пишут, что ощутили короткий толчок на два-три балла.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650920648_85szcj.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 7,
+   "headline": "В Швеции задержали мужчину, проникшего в дом главы МИД Эббы Буш",
+   "body": "Шведская полиция задержала мужчину, проникшего в дом министра иностранных дел Эббы Буш под Уппсалой, сообщает телеканал SVT со ссылкой на источники. Инцидент произошел в субботу под Уппсалой.\n\nБуш была дома и сама вызвала полицию. Как уточняет SVT, инцидент произошел в субботу в доме министра под Уппсалой. Буш в этот момент была дома и сама вызвала полицию.\n\nПодозреваемого задержали в Стокгольме, но отпустили по решению прокурора. Дело передано полиции безопасности (Säpo). Правоохранители подтвердили факт расследования, но отказались подтверждать личность потерпевшей. Буш вступила в должность министра иностранных дел 4 декабря.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "новости",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261206/shvetsija-2136572260.html",
+   "published_at": "2026-12-06T20:33:11.918Z",
+   "published_at_msk": "06.12.2026 23:33",
+   "photo_url": "https://shum24.spru.run/media/card_1796650920370_vvrz55.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/6",
+   "telegram_message_id": 6,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Шведская полиция задержала мужчину, проникшего в дом министра иностранных дел Эббы Буш под Уппсалой, сообщает телеканал SVT со ссылкой на источники. Инцидент произошел в субботу под Уппсалой.\n\nБуш была дома и сама вызвала полицию. Как уточняет SVT, инцидент произошел в субботу в доме министра под Уппсалой. Буш в этот момент была дома и сама вызвала полицию.\n\nПодозреваемого задержали в Стокгольме, но отпустили по решению прокурора. Дело передано полиции безопасности (Säpo). Правоохранители подтвердили факт расследования, но отказались подтверждать личность потерпевшей. Буш вступила в должность министра иностранных дел 4 декабря.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650920370_vvrz55.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 6,
+   "headline": "Пожар в многоквартирном доме в Судогде Владимирской области, есть погибшие",
+   "body": "Пожар произошел в многоквартирном доме в Судогде Владимирской области, есть погибшие, сообщила пресс-служба региональной прокуратуры.\n\n«Сегодня вечером произошло возгорание многоквартирного жилого дома по улице Красная города Судогды… В результате происшествия имеются погибшие, остальные жильцы эвакуированы», — говорится в сообщении ведомства. Отмечается, что установление причин возгорания, а также соблюдение прав потерпевших находятся на контроле прокуратуры региона.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "🚨",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261206/pozhar-2136574802.html",
+   "published_at": "2026-12-06T20:18:17.764Z",
+   "published_at_msk": "06.12.2026 23:18",
+   "photo_url": "https://shum24.spru.run/media/card_1796650920079_uern2d.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/5",
+   "telegram_message_id": 5,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Пожар произошел в многоквартирном доме в Судогде Владимирской области, есть погибшие, сообщила пресс-служба региональной прокуратуры.\n\n«Сегодня вечером произошло возгорание многоквартирного жилого дома по улице Красная города Судогды… В результате происшествия имеются погибшие, остальные жильцы эвакуированы», — говорится в сообщении ведомства. Отмечается, что установление причин возгорания, а также соблюдение прав потерпевших находятся на контроле прокуратуры региона.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650920079_uern2d.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 5,
+   "headline": "Аэробус А-330 рейсом из Пекина экстренно приземлился в Шереметьево",
+   "body": "Аэробус А-330 рейсом из Пекина экстренно сел в московском аэропорту. На борту воздушного судна находились 280 человек, включая семь членов экипажа.\n\n«В аэропорту «Шереметьево» в 21.54 экстренно приземлился аэробус 330 рейсом 7985 Пекин — Москва», — сказал собеседник агентства. Он добавил, что, по предварительной информации, на борту самолета сработал датчик неисправности противообледенительной системы. «Самолет перевозил 280 человек, из них семь членов экипажа, сел штатно в 21.54», — заключил собеседник агентства.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "ЧП/катастрофа",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261206/samolet-2136573230.html",
+   "published_at": "2026-12-06T20:17:56.412Z",
+   "published_at_msk": "06.12.2026 23:17",
+   "photo_url": "https://shum24.spru.run/media/card_1796650919810_20ey7w.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/4",
+   "telegram_message_id": 4,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Аэробус А-330 рейсом из Пекина экстренно сел в московском аэропорту. На борту воздушного судна находились 280 человек, включая семь членов экипажа.\n\n«В аэропорту «Шереметьево» в 21.54 экстренно приземлился аэробус 330 рейсом 7985 Пекин — Москва», — сказал собеседник агентства. Он добавил, что, по предварительной информации, на борту самолета сработал датчик неисправности противообледенительной системы. «Самолет перевозил 280 человек, из них семь членов экипажа, сел штатно в 21.54», — заключил собеседник агентства.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650919810_20ey7w.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  },
+  {
+   "id": 4,
+   "headline": "Сотрудник посольства Палестины Саеб Табаб погиб в ДТП в провинции Коджаэли",
+   "body": "Сотрудник посольства Палестины Саеб Табаб, отвечавший за связи с общественностью, погиб в автомобильной аварии в провинции Коджаэли на северо-западе Турции. Авария произошла около 11.30 мск на автомагистрали Северная Мармара в районе Севиндикли округа Керфез, когда водитель потерял управление и врезался в дорожное ограждение.\n\nВодитель потерял управление, после чего автомобиль врезался в дорожное ограждение. На место прибыли пожарные, медики и жандармерия.\n\nТяжело пострадавшего Табаба извлекли из поврежденной машины и передали врачам.\n\n🖼 Иллюстрация\n\n⚡ ШУМ 24 | Подписаться",
+   "category": "🚨 ЧП",
+   "source_name": "РИА Новости",
+   "source_url": "https://ria.ru/20261206/sotrudnik-2136568354.html",
+   "published_at": "2026-12-06T20:15:54.485Z",
+   "published_at_msk": "06.12.2026 23:15",
+   "photo_url": "https://shum24.spru.run/media/card_1796650919070_187gvs.jpg",
+   "video_url": null,
+   "telegram_link": "https://t.me/shum_24_7/3",
+   "telegram_message_id": 3,
+   "post_type": "photo",
+   "relevance": "generated",
+   "editorial_mode": "news_link",
+   "editorial_confirmations": 0,
+   "sources": [],
+   "text": "Сотрудник посольства Палестины Саеб Табаб, отвечавший за связи с общественностью, погиб в автомобильной аварии в провинции Коджаэли на северо-западе Турции. Авария произошла около 11.30 мск на автомагистрали Северная Мармара в районе Севиндикли округа Керфез, когда водитель потерял управление и врезался в дорожное ограждение.\n\nВодитель потерял управление, после чего автомобиль врезался в дорожное ограждение. На место прибыли пожарные, медики и жандармерия.\n\nТяжело пострадавшего Табаба извлекли из поврежденной машины и передали врачам.",
+   "type": "direct_source",
+   "type_ru": "новость по прямому источнику",
+   "independent_sources": 0,
+   "media": {
+    "url": "https://shum24.spru.run/media/card_1796650919070_187gvs.jpg",
+    "kind": "photo",
+    "origin": "РИА Новости",
+    "relevance": "generated",
+    "license_basis": "сгенерированная иллюстрация"
+   }
+  }
+ ]
+}
