@@ -1,0 +1,7 @@
+{
+ "ok": true,
+ "runs": 0,
+ "last_run_msk": "ожидает первую сборку workflow",
+ "interval_target_minutes": 5,
+ "runs_log": []
+}

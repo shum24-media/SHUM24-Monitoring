@@ -1,0 +1,29 @@
+# ШУМ 24 — новостной канал
+
+> Русскоязычный новостной канал. Полные тексты публикаций за последние 48 часов,
+> время по МСК, первоисточники, тип материала, изображения и факты качества.
+
+## Форматы (без JavaScript, без авторизации, без токенов и cookies)
+- JSON: /feed.json
+- TXT: /feed.txt
+- Markdown: /feed.md
+- RSS: /rss.xml
+- HTML: /index.html
+- Только метрики: /status.json
+- Периодичность: /updates.json
+- Telegram: https://t.me/s/shum_24_7
+- Источник данных: https://shum24.spru.run/public/feed.json?hours=48
+
+## Поля
+- posts[]: headline, text (полный текст), published_at_msk, source_name, source_url,
+  telegram_link, category, type (own_editorial | direct_source), independent_sources,
+  media {url, kind, origin, relevance, license_basis}
+- metrics: posts_total, posts_editorial, editorial_share_pct (цель 70), visual_coverage_pct,
+  media_class_last10/30, real_event_photo_last30, audience
+
+## Правила канала
+- Один Telegram-пост — одно событие.
+- Собственный редакционный материал требует двух независимых первоисточников.
+- Публикация каждые 15 минут, до 96 постов в сутки.
+
+Финансовая статистика и внутренняя техника публично не публикуются.
