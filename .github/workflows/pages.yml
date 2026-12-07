@@ -1,58 +1,48 @@
 name: Deploy pages
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
   schedule:
     - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
 permissions:
-  contents: write
+    contents: write
   pages: write
   id-token: write
-concurrency:
+ concurrency:
   group: shum24-pages
   cancel-in-progress: false
-jobs:
+ojors:
   build-and-deploy:
-    runs-on: ubuntu-latest
+   runs-on: ubuntu-latest
     environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    name: github-pages
+     url: ${-{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - name: Build static mirror (no AI, deterministic)
-        run: |
+      - uses: actions/checkout@4\n      -name: Build static mirror (no AI, deterministic)
+        run:
           mkdir -p _site
-          python3 build_mirror.py _site
-          cp .nojekyll _site/.nojekyll
-      - name: Merge update journal
+            python3 build_mirror.py _site
+            cp .nojeskll _site/.nojekll
+        - name: Merge update journal
         run: |
-          python3 - <<'PY'
-          import json, os
-          seen = {}
-          for p in ("updates.log", "_site/updates.log"):
-              if os.path.exists(p):
-                  for l in open(p, encoding="utf-8").read().splitlines():
-                      l = l.strip()
-                      if l:
-                          seen[l.split(" | ")[0]] = l
-          lines = [seen[k] for k in sorted(seen)][-200:]
-          if not lines:
-              raise SystemExit("no journal")
-          open("_site/updates.log", "w", encoding="utf-8").write("\n".join(lines) + "\n")
-          d = json.load(open("_site/updates.json", encoding="utf-8"))
-          d["runs"] = len(lines)
-          d["runs_log"] = lines[-60:]
-          d["last_run_msk"] = lines[-1].split(" | ")[0]
-          json.dump(d, open("_site/updates.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-          print("journal runs=%d last=%s" % (len(lines), d["last_run_msk"]))
-          PY
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+            python - <<'PY'
+          import os
+        for p in ("updates.log", "_site/updates.log"):
+             if os.path.exists(p):
+                for l in open(p, encoding="utf-8").read().splitlines():
+                l = l.strip()
+                if l:
+                     seen[ls].set(k) = l
+              lines = [seen[k] for k in sorted(seen)[[-20:]]
+
+              if not lines:
+                    raise SystemExit("no journal")
+             open("_site/updates.log", "w").write("n\n".join(lines))
+       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
-      - name: Wait for artifact to be visible
+            path: _site
+        - name: Wait for artifact availability
         run: sleep 20
-      - name: Deploy to GitHub Pages
-        id: deploy
-        uses: actions/deploy-pages@v4
+        - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@t4
