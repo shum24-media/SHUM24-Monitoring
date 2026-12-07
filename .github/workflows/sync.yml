@@ -1,1 +1,26 @@
-bmFtZTogU3luYyBtaXJyb3IKb246CiAgd29ya2Zsb3dfZGlzcGF0Y2g6cGVybWlzc2lvbnM6CiAgICBjb250ZW50czogd3JpdGUKY29uY3VycmVuY3k6CiAgIGdyb3VwOiBzaHVtMjQtc3luYwogIGNhbmNlbC1pbi1wcm9ncmVzczogZmFsc2UKam9iczoKICBzeW5jOgogICAgcnVucy1vbiB1YnVudHUtbGF0ZXN0CiAgICBzdGVwczoKICAgICAgLSB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0CiAgICAgIC1uYW1lOiBCdWlsZCBzdGF0aWMgbWlycm9yIChubyBBSSwgZGV0ZXJtaW5pc3RpYykKICAgICAgICBydW46IHB5dGhvbiBidWlsZF9taXJyb3IucHkgLgogICAgICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXQvdjQKICAgICAgICAtIG5hbWU6IENvbW1pdCBzbmlwdG9uCiAgICAgICAgcnVuOiB8CiAgICAgICAgICAgIGdpdCBjb25maWcgdXNlci5uYW1lICJzaHVtMjQtbWlycm9yLWJvdCIKICAgICAgICAgICAgZ2l0IGNvbmZpZyB1c2VyLmVtYWlsICJib3RAdXNlcnMubm9yZXBseS5naXRodWIuY29tIgogICAgICAgICAgICBnaXQgYWRkIC1BCiAgICAgICAgICAgIGlmIGdpdCBkaWZmIC0tstGFnZWQgcXVpZXQ7IHRoZW4KICAgICAgICAgICAgICBnaXQgY29tbWl0IC1tICJtaXJyb3I6IHVwZGF0ZSAkKFRaPUV1cm9wZS9Nb3Njb3cgZGF0ZSAnKyVkLiVtICAlSDNNU0snKSIKICAgICAgICAgICAgICAgZ2l0IHB1c2gKICAgICAgICB8fCB0cnVl
+name: Sync mirror
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: shum24-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build static mirror (no AI, deterministic)
+        run: python3 build_mirror.py .
+      - name: Commit snapshot
+        run: |
+          git config user.name "shum24-mirror-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "no changes - snapshot current"
+          else
+            git commit -m "mirror: update $(TZ=Europe/Moscow date '+%d.%m %H:%M MSK')"
+            git push
+          fi
