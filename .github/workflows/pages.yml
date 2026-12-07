@@ -27,15 +27,16 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os
-          lines = []
+          seen = {}
           for p in ("updates.log", "_site/updates.log"):
               if os.path.exists(p):
-                  cur = [l.strip() for l in open(p, encoding="utf-8").read().splitlines() if l.strip()]
-                  if cur:
-                      lines = cur if len(cur) > len(lines) else lines
+                  for l in open(p, encoding="utf-8").read().splitlines():
+                      l = l.strip()
+                      if l:
+                          seen[l.split(" | ")[0]] = l
+          lines = [seen[k] for k in sorted(seen)][-200:]
           if not lines:
               raise SystemExit("no journal")
-          lines = lines[-200:]
           open("_site/updates.log", "w", encoding="utf-8").write("\n".join(lines) + "\n")
           d = json.load(open("_site/updates.json", encoding="utf-8"))
           d["runs"] = len(lines)
