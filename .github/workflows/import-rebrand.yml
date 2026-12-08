@@ -1,0 +1,26 @@
+name: Импорт ребрендинга РАЗРЯД (зеркало)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Скачать архив
+        run: |
+          set -e
+          curl -fsSL -o mrep.tgz "https://api.spru.io/files/enGPS7d3rbcYgp7vBh4UOQ/monitoring-rebrand.tar.gz"
+          mkdir -p mrep && tar -xzf mrep.tgz -C mrep
+      - name: Записать файлы
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp mrep/build_mirror.py build_mirror.py
+          cp mrep/README.md README.md
+          git add build_mirror.py README.md
+          git commit -m "rebrand: РАЗРЯД — зеркало на новый адрес t.me/razryad_news"
+          git push origin main
