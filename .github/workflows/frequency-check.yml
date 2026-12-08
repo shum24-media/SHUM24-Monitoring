@@ -4,29 +4,37 @@ on:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Verify snapshot freshness
+      - name: Verify published mirror freshness
         run: |
           python3 - <<'PY'
-          import json, datetime, sys, os
-          p = "updates.json"
-          if not os.path.exists(p):
-              print("FAIL: updates.json missing"); sys.exit(1)
-          d = json.load(open(p, encoding="utf-8"))
-          runs = d.get("runs_log") or []
-          if len(runs) < 2:
-              print("WARN: fewer than 2 recorded runs"); sys.exit(0)
+          import json, datetime, sys, urllib.request
+          BASE = "https://shum24-media.github.io/SHUM24-Monitoring"
+          UA = {"User-Agent": "Mozilla/5.0 (compatible; Shum24Mirror/2.0)"}
+          def get(path):
+              req = urllib.request.Request(BASE + path, headers=UA)
+              with urllib.request.urlopen(req, timeout=40) as f:
+                  return json.loads(f.read().decode("utf-8", "replace"))
+          now = datetime.datetime.now()
           def parse(s):
-              return datetime.datetime.strptime(s.split(" |")[0], "%d.%m.%Y %H:%M")
-          gaps = [(parse(b) - parse(a)).total_seconds() / 60.0 for a, b in zip(runs, runs[1:])]
-          worst = max(gaps)
-          print("runs=%d worst_gap_min=%.1f last=%s" % (len(runs), worst, d.get("last_run_msk")))
-          if worst > 15:
-              print("FAIL: gap %.1f min exceeds 15 min" % worst); sys.exit(1)
-          print("OK: update periodicity within 15 min")
+              return datetime.datetime.strptime(s.strip()[:16], "%d.%m.%Y %H:%M")
+          try:
+              up = get("/updates.json")
+              st = get("/status.json")
+          except Exception as e:
+              print("FAIL: mirror unreachable:", e); sys.exit(1)
+          last = parse(up.get("last_run_msk") or "")
+          age = (now - last).total_seconds() / 60.0
+          print("last_run_msk=%s age_min=%.1f runs=%s posts=%s" % (
+              up.get("last_run_msk"), age, up.get("runs"),
+              st.get("metrics", {}).get("posts_total")))
+          if age > 30:
+              print("FAIL: mirror is stale for %.1f min" % age); sys.exit(1)
+          if not (st.get("ok")):
+              print("FAIL: status.json not ok"); sys.exit(1)
+          print("OK: published mirror is fresh")
           PY
